@@ -32,11 +32,17 @@ struct GenericLoadAndFilterTests {
 
         try await provider.start()
         try? await Task.sleep(nanoseconds: 400_000_000)
+        // FSEvents may still deliver the creation of the folders above after
+        // the stream starts, and a folder made inside the filter is a change
+        // inside it. Count from wherever that leaves us.
+        let before = await collector.settle().count
         scratch.write("shell state", to: "1.txt", in: noise)
-        #expect(await collector.settle().isEmpty)
+        #expect(await collector.settle().count == before)
 
         scratch.write("{}", to: "abc.jsonl", in: chat)
-        #expect(await collector.wait(for: 1, timeout: 6).first?.activity == .working)
+        let after = await collector.wait(for: before + 1, timeout: 6)
+        #expect(after.count == before + 1)
+        #expect(after.last?.activity == .working)
 
         await provider.stop()
         await collector.stop()
