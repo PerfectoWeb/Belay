@@ -41,6 +41,7 @@ public actor GenericProvider: ActivityProvider {
     let access: FileAccessProvider
     let clock: any Clock
     let roster: @Sendable () -> Set<String>?
+    let load: @Sendable (String) -> Double?
     private let continuation: AsyncStream<ActivitySignal>.Continuation
     let queue = DispatchQueue(label: "com.perfectoweb.belay.providers.generic", qos: .utility)
 
@@ -51,6 +52,8 @@ public actor GenericProvider: ActivityProvider {
     var streams: [String: FileEventStream] = [:]
     var followers: [String: [GenericTarget.ID]] = [:]
     var liveProcesses: Set<String> = []
+    /// The last CPU reading per load-watched target, for the next tick to diff.
+    var loadSamples: [GenericTarget.ID: (cpu: Double, at: Date)] = [:]
     var ticker: DispatchSourceTimer?
     var tickCount = 0
     // Internal, not private: `handle` reads it from GenericProviderWatching.swift.
@@ -60,7 +63,8 @@ public actor GenericProvider: ActivityProvider {
         targets: [GenericTarget] = [],
         access: FileAccessProvider = DirectFileAccess(),
         clock: any Clock = SystemClock(),
-        roster: (@Sendable () -> Set<String>?)? = nil
+        roster: (@Sendable () -> Set<String>?)? = nil,
+        load: (@Sendable (String) -> Double?)? = nil
     ) {
         self.targets = targets
         self.access = access
@@ -68,6 +72,7 @@ public actor GenericProvider: ActivityProvider {
         // Injectable so a test can name a process that does not exist without
         // asking the machine's real process table to play along.
         self.roster = roster ?? { ProcessRoster.scan() }
+        self.load = load ?? { ProcessLoad.cpuSeconds(named: $0) }
         let made = AsyncStream.makeStream(
             of: ActivitySignal.self, bufferingPolicy: .bufferingNewest(256))
         signals = made.stream
@@ -135,6 +140,7 @@ public actor GenericProvider: ActivityProvider {
         ticker = nil
         watches.removeAll()
         liveProcesses.removeAll()
+        loadSamples.removeAll()
         tickCount = 0
         isStarted = false
     }

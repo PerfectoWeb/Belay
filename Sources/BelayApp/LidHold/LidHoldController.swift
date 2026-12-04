@@ -107,6 +107,7 @@ final class LidHoldController {
             holding: state.isHolding,
             lidClosed: Clamshell.isClosed() ?? false,
             thermalSerious: thermal == .serious || thermal == .critical,
+            stayReachable: settings.lidHoldOnPower && DisplaySleepDelay.isOnACNow,
             now: Date(),
             monotonic: ProcessInfo.processInfo.systemUptime)
 

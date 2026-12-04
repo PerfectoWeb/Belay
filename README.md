@@ -39,7 +39,7 @@ Belay is not a `~/.claude` folder watcher with a power cord. There are two indep
 - **Precise Detection** – optional, in the direct build: the agent's own hooks
   report the exact moment a turn starts working, waits for you, or finishes –
   over a loopback port that never leaves your Mac.
-- **Everything else** – presets for Gemini CLI, OpenCode, Aider and Pi, plus
+- **Everything else** – presets for Gemini CLI, OpenCode, Cursor, Aider and Pi, plus
   watch-a-folder, watch-a-process, and a local webhook for anything that can
   send one HTTP request.
 

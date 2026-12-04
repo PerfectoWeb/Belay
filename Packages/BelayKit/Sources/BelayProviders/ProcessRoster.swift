@@ -28,6 +28,11 @@ enum ProcessRoster {
     /// and ends sessions, while `nil` says "ask again later". Treating a failed
     /// syscall as an empty process table would drop the assertion mid-turn.
     static func scan(uid: uid_t = getuid()) -> Set<String>? {
+        table(uid: uid).map { Set($0.map(\.name)) }
+    }
+
+    /// Every process of the user, as (pid, lowercased command name).
+    static func table(uid: uid_t = getuid()) -> [(pid: pid_t, name: String)]? {
         var request: [Int32] = [CTL_KERN, KERN_PROC, KERN_PROC_UID, Int32(uid)]
         var byteCount = 0
         guard sysctl(&request, u_int(request.count), nil, &byteCount, nil, 0) == 0, byteCount > 0
@@ -43,7 +48,7 @@ enum ProcessRoster {
         guard sysctl(&request, u_int(request.count), buffer, &readCount, nil, 0) == 0
         else { return nil }
 
-        var names: Set<String> = []
+        var rows: [(pid: pid_t, name: String)] = []
         for index in 0..<(readCount / stride) {
             let name = withUnsafePointer(to: buffer[index].kp_proc.p_comm) { field in
                 field.withMemoryRebound(to: CChar.self, capacity: commandNameLimit + 1) {
@@ -51,9 +56,9 @@ enum ProcessRoster {
                 }
             }
             guard !name.isEmpty else { continue }
-            names.insert(name.lowercased())
+            rows.append((buffer[index].kp_proc.p_pid, name.lowercased()))
         }
-        return names
+        return rows
     }
 
     static func contains(_ name: String, in roster: Set<String>) -> Bool {

@@ -113,6 +113,17 @@ it from other local processes.
 The App Store build ships **without** the `com.apple.security.network.client`
 entitlement, so it is not merely that Belay does not phone home. It cannot.
 
+## Links, Shortcuts and the `belay` command
+
+Belay registers the `belay://` scheme with two verbs, hold and release
+([AUTOMATION.md](AUTOMATION.md)). A link can come from anywhere, including a
+web page, so what one can do is deliberately small: switch to Always on for a
+bounded time, at most twenty-four hours, or switch back to Auto. A link carries
+no token because there is nothing behind it to protect: no data is returned,
+no file is touched, and the battery guard, the awake limit and the thermal
+release all still apply. A duration that does not parse is rejected rather
+than read as "no limit".
+
 ## Verify it yourself
 
 ```bash

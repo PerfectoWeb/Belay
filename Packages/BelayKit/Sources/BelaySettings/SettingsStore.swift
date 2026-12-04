@@ -231,13 +231,17 @@ public final class SettingsStore {
         set { update { $0.lidHold = newValue } }
     }
 
+    public var lidHoldOnPower: Bool {
+        get { values.lidHoldOnPower }
+        set { update { $0.lidHoldOnPower = newValue } }
+    }
+
     public func isEnabled(_ provider: ProviderID) -> Bool {
         values.enabledProviders.contains(provider)
     }
 
     /// Single write path: clamp, then assign, which persists and notifies.
-    /// Clamping before assignment is what keeps a caller's bad number out of
-    /// both the plist and the policy.
+    /// Clamping first keeps a caller's bad number out of plist and policy.
     func update(_ change: (inout SettingsValues) -> Void) {
         var next = values
         change(&next)

@@ -28,6 +28,10 @@ public struct LidHold: Sendable, Equatable {
         public var lidClosed: Bool
         /// `ProcessInfo.thermalState` at `serious` or worse.
         public var thermalSerious: Bool
+        /// The user asked for the Mac to stay reachable and it is on power:
+        /// a reason to hold with no agent working, and one the time cap does
+        /// not apply to. Heat still releases it.
+        public var stayReachable: Bool
         public var now: Date
         /// A monotonic reading (`ProcessInfo.systemUptime`), which is what the
         /// cap is measured on: a privileged flag must not stay up longer
@@ -41,6 +45,7 @@ public struct LidHold: Sendable, Equatable {
             holding: Bool,
             lidClosed: Bool,
             thermalSerious: Bool,
+            stayReachable: Bool = false,
             now: Date,
             monotonic: TimeInterval
         ) {
@@ -48,6 +53,7 @@ public struct LidHold: Sendable, Equatable {
             self.holding = holding
             self.lidClosed = lidClosed
             self.thermalSerious = thermalSerious
+            self.stayReachable = stayReachable
             self.now = now
             self.monotonic = monotonic
         }
@@ -87,8 +93,9 @@ public struct LidHold: Sendable, Equatable {
     public var isEngaged: Bool { engagedSince != nil }
 
     public mutating func evaluate(_ sample: Sample) -> Command? {
+        let wanted = sample.holding || sample.stayReachable
         if engagedSince != nil {
-            if !sample.enabled || !sample.holding {
+            if !sample.enabled || !wanted {
                 disengage()
                 tripped = false
                 return .release(.done)
@@ -97,6 +104,12 @@ public struct LidHold: Sendable, Equatable {
                 disengage()
                 tripped = true
                 return .release(.thermal)
+            }
+            // On power for reachability the cap does not run, and it starts
+            // from zero the moment that reason goes away with work still on.
+            if sample.stayReachable {
+                engagedAtMonotonic = sample.monotonic
+                return nil
             }
             if let began = engagedAtMonotonic, sample.monotonic - began >= cap {
                 disengage()
@@ -109,10 +122,10 @@ public struct LidHold: Sendable, Equatable {
         // A guard that fired stays fired until the work itself ends; only a
         // fresh hold earns a fresh flag.
         if tripped {
-            if !sample.holding || !sample.enabled { tripped = false }
+            if !wanted || !sample.enabled { tripped = false }
             return nil
         }
-        guard sample.enabled, sample.holding else { return nil }
+        guard sample.enabled, wanted else { return nil }
         // Not a release rule while engaged with the lid open — see above —
         // but no reason to raise the flag on a machine already running hot
         // with the lid shut.

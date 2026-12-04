@@ -1,0 +1,103 @@
+What's New – Belay 2.2.0
+
+The card's text, every language in one place. '# ' starts an item's title, the paragraph under it is the body. Items must stay in the same order in every language. Edit freely, save, then ask for a rebuild: this file gets synced into the code and the string catalogue, and the card shows it.
+
+Direct-only (never shown in the App Store build): Keep your Mac reachable. The store build shows the first two items.
+
+=== en ===
+
+# Control Belay from your scripts
+
+Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.
+
+# Cursor and Ollama
+
+New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.
+
+# Keep your Mac reachable
+
+With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.
+
+=== ru ===
+
+# Управляйте Belay из скриптов
+
+Используйте «Команды», ссылки belay:// или команду belay в Терминале, чтобы Mac не засыпал заданное время. По окончании таймера Belay возвращается в режим «Авто».
+
+# Cursor и Ollama
+
+Новые пресеты в Настройках не дают Mac уснуть, пока Cursor работает или локальная модель в Ollama генерирует ответ.
+
+# Сохраните доступ к Mac
+
+При включённой работе с закрытой крышкой Mac может не спать, пока подключён к питанию, чтобы вы могли подключиться к нему с другого устройства. При перегреве переход в сон по-прежнему возможен.
+
+=== de ===
+
+# Steuere Belay per Skript
+
+Nutze Kurzbefehle, belay://-Links oder den Befehl belay im Terminal, um deinen Mac für eine bestimmte Zeit wach zu halten. Nach Ablauf des Timers wechselt Belay zurück zu Automatik.
+
+# Cursor und Ollama
+
+Neue Voreinstellungen halten deinen Mac wach, während Cursor arbeitet oder ein lokales Modell in Ollama eine Antwort erzeugt. Du findest sie in den Einstellungen.
+
+# Dein Mac bleibt erreichbar
+
+Mit „Arbeiten bei geschlossenem Deckel“ kann dein Mac am Netzteil wach bleiben, damit du von einem anderen Gerät darauf zugreifen kannst. Wird er zu heiß, kann er weiterhin in den Ruhezustand wechseln.
+
+=== es ===
+
+# Controla Belay desde tus scripts
+
+Usa Atajos, enlaces belay:// o el comando belay en Terminal para mantener tu Mac despierto durante el tiempo que elijas. Cuando termina el temporizador, Belay vuelve a Auto.
+
+# Cursor y Ollama
+
+Los nuevos ajustes predefinidos en Ajustes mantienen tu Mac despierto mientras Cursor trabaja o un modelo local en Ollama genera una respuesta.
+
+# Mantén tu Mac accesible
+
+Con «Trabajo con la tapa cerrada» activado, tu Mac puede seguir despierto mientras esté enchufado para que accedas a él desde otro dispositivo. Si se calienta demasiado, puede entrar en reposo.
+
+=== fr ===
+
+# Contrôlez Belay depuis vos scripts
+
+Utilisez Raccourcis, les liens belay:// ou la commande belay dans Terminal pour garder votre Mac éveillé pendant la durée choisie. À la fin du minuteur, Belay revient en mode Auto.
+
+# Cursor et Ollama
+
+Les nouveaux préréglages dans les Réglages gardent votre Mac éveillé pendant que Cursor travaille ou qu’un modèle local dans Ollama génère une réponse.
+
+# Gardez votre Mac accessible
+
+Avec « Travail capot fermé » activé, votre Mac peut rester éveillé tant qu’il est branché, pour vous permettre d’y accéder depuis un autre appareil. Il peut toujours se mettre en veille s’il chauffe trop.
+
+=== it ===
+
+# Controlla Belay dai tuoi script
+
+Usa Comandi Rapidi, i link belay:// o il comando belay in Terminale per tenere sveglio il Mac per il tempo che scegli. Allo scadere del timer, Belay torna su Auto.
+
+# Cursor e Ollama
+
+I nuovi preset nelle Impostazioni tengono sveglio il Mac mentre Cursor lavora o un modello locale in Ollama genera una risposta.
+
+# Mantieni il Mac raggiungibile
+
+Con «Lavoro a coperchio chiuso» attivo, il Mac può restare sveglio mentre è collegato all’alimentazione, così puoi accedervi da un altro dispositivo. Può comunque andare in stop se si scalda troppo.
+
+=== zh-Hans ===
+
+# 用脚本控制 Belay
+
+通过快捷指令、belay:// 链接或终端中的 belay 命令，让 Mac 在指定时间内保持唤醒。计时结束后，Belay 会恢复为“自动”模式。
+
+# Cursor 和 Ollama
+
+设置中新增 Cursor 和 Ollama 预设，让 Mac 在 Cursor 工作或 Ollama 中的本地模型生成回答时保持唤醒。
+
+# 接通电源时保持可访问
+
+开启合盖工作后，Mac 可在接通电源时保持唤醒，方便你从其他设备访问。温度过高时，仍可进入睡眠。

@@ -113,6 +113,11 @@ re-enumerate processes, and re-derive state from scratch. Signals that arrived
   hard cap and a thermal release. Measured 2026-08-18 on battery, no display:
   flag up, the lid shut and music kept playing; flag down, same lid, asleep in
   seventy seconds ("Clamshell Sleep" in `pmset -g log`).
+  **Stay reachable on power** is the same flag with a second reason to raise
+  it: while the Mac is plugged in the hold is up with no agent working, so a
+  phone or another computer can reach it. The time cap does not run for that
+  reason, since there is no work to bound; the thermal release does, and
+  unplugging ends it.
 - **Display sleep is normal.** By default the screen still turns off. That's
   intentional and saves real power; the machine underneath stays awake.
 - **Verify it yourself:** `pmset -g assertions | grep -i belay`. Put this line in

@@ -279,6 +279,16 @@ including DeepSeek-backed tools:
 - watch for a process name being alive *and* its transcript path changing
 - accept a local webhook: `curl -s localhost:<port>/hook?token=…&state=working`
   documented in the README so any tool with a shell hook can integrate in one line
+- narrow a watched folder with a path filter: only changes inside a folder of
+  that name count. The Cursor preset uses it (`agent-transcripts`), because
+  the project folders around those transcripts churn while the editor is
+  merely open
+- read a named process by its processor time: two readings a tick apart, and
+  a rate above the target's threshold is work. This is for a tool that writes
+  nothing while it works, such as a model server (the Ollama preset). It is
+  the one place a live process is a signal and not just context. It uses
+  `PROC_PIDTASKINFO`, which the App Sandbox answers for the user's other
+  processes, so it works in both builds
 
 Ship the generic provider with 2–3 preset templates (Aider, Gemini CLI, Cline)
 that are just pre-filled configurations, not code.

@@ -55,7 +55,7 @@ extension GenericProvider {
         // existence is not an agent working in it.
         for path in paths.map(Self.canonical) {
             for (folder, ids) in followers where path.hasPrefix(folder + "/") {
-                touched.formUnion(ids)
+                touched.formUnion(ids.filter { passesFilter(path, under: folder, target: $0) })
             }
         }
         for id in touched { noteChange(target: id, at: now) }
@@ -66,6 +66,13 @@ extension GenericProvider {
     /// same way. Comparing the two forms directly makes a watch on anything
     /// under them match nothing at all, silently — so both sides are compared in
     /// one canonical shape, lexically, without touching the disk per event.
+    /// A target with a path filter only counts changes that sit inside a
+    /// folder of that name, somewhere below the watched root.
+    private func passesFilter(_ path: String, under folder: String, target id: GenericTarget.ID) -> Bool {
+        guard let filter = targets.first(where: { $0.id == id })?.pathFilter else { return true }
+        return path.dropFirst(folder.count).split(separator: "/").dropLast().contains { $0 == filter }
+    }
+
     static func canonical(_ path: String) -> String {
         let prefix = "/private/"
         guard path.hasPrefix(prefix) else { return path }
@@ -144,10 +151,31 @@ extension GenericProvider {
 
     func tick() {
         let now = clock.now
+        sweepForLoad(now: now)
         sweepForIdle(now: now)
         tickCount += 1
         guard tickCount.isMultiple(of: 3) else { return }
         sweepForDeadProcesses(now: now)
+    }
+
+    /// A tool that writes nothing while it works is read by its processor
+    /// time instead: two readings a tick apart, and a rate above the target's
+    /// threshold is work.
+    func sweepForLoad(now: Date) {
+        for target in targets {
+            guard let threshold = target.busyAbove, let name = target.processName else { continue }
+            guard let cpu = load(name) else {
+                loadSamples[target.id] = nil
+                continue
+            }
+            defer { loadSamples[target.id] = (cpu, now) }
+            guard let last = loadSamples[target.id] else { continue }
+            let elapsed = now.timeIntervalSince(last.at)
+            // A restarted process starts its count over; a negative step is
+            // that, not work.
+            guard elapsed > 0, cpu >= last.cpu else { continue }
+            if (cpu - last.cpu) / elapsed >= threshold { noteChange(target: target.id, at: now) }
+        }
     }
 
     func sweepForIdle(now: Date) {

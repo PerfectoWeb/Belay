@@ -54,6 +54,18 @@ struct LidHoldGroup: View {
             refreshStatus()
         }
 
+        if settings.lidHold {
+            GroupedCheckbox(
+                title: "Stay reachable on power",
+                explanation: """
+                    While plugged in, your Mac stays awake even with no agent \
+                    working, so you can reach it from another device. It \
+                    can still sleep if it gets too hot.
+                    """,
+                isOn: $settings.lidHoldOnPower
+            )
+        }
+
         if settings.lidHold, status == .requiresApproval {
             HStack(spacing: 8) {
                 Button("Open Login Items") {

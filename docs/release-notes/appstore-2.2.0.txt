@@ -1,0 +1,47 @@
+App Store "What’s New in This Version" – Belay 2.2.0
+
+Nothing here may mention Precise Detection, hooks, Auto Allow or Lid Hold: the
+App Store build is sandboxed and has none of them. Everything below is true of
+this build on its own.
+
+--- EN ---
+
+Control Belay with Shortcuts, belay:// links, or the belay command in Terminal. Keep your Mac awake, let it sleep normally, or check its status. Belay returns to Auto when the timer ends.
+
+New Cursor and Ollama presets keep your Mac awake while Cursor works or Ollama generates a response with a local model. Enable either preset in Settings.
+
+--- RU ---
+
+Управляйте Belay через «Команды», ссылки belay:// или команду belay в Терминале. Можно не давать Mac уснуть, вернуть обычный режим сна или узнать текущее состояние. По окончании таймера Belay возвращается в режим «Авто».
+
+Новые пресеты Cursor и Ollama не дают Mac уснуть, пока Cursor работает или локальная модель в Ollama генерирует ответ. Включите нужный пресет в Настройках.
+
+--- DE ---
+
+Steuere Belay über Kurzbefehle, belay://-Links oder den Befehl belay im Terminal. Halte deinen Mac wach, lass ihn wieder normal schlafen oder frage seinen Status ab. Nach Ablauf des Timers wechselt Belay zurück zu Automatik.
+
+Neue Voreinstellungen für Cursor und Ollama halten deinen Mac wach, während Cursor arbeitet oder ein lokales Modell in Ollama eine Antwort erzeugt. Aktiviere sie bei Bedarf in den Einstellungen.
+
+--- ES ---
+
+Controla Belay con Atajos, enlaces belay:// o el comando belay en Terminal. Mantén tu Mac despierto, permite que vuelva a reposar normalmente o consulta su estado. Cuando termina el temporizador, Belay vuelve a Auto.
+
+Los nuevos ajustes predefinidos para Cursor y Ollama mantienen tu Mac despierto mientras Cursor trabaja o un modelo local en Ollama genera una respuesta. Activa los que necesites en Ajustes.
+
+--- FR ---
+
+Contrôlez Belay avec Raccourcis, les liens belay:// ou la commande belay dans Terminal. Gardez votre Mac éveillé, laissez-le se mettre en veille normalement ou consultez son état. À la fin du minuteur, Belay revient en mode Auto.
+
+Les nouveaux préréglages Cursor et Ollama gardent votre Mac éveillé pendant que Cursor travaille ou qu’un modèle local dans Ollama génère une réponse. Activez ceux dont vous avez besoin dans les Réglages.
+
+--- IT ---
+
+Controlla Belay con Comandi Rapidi, i link belay:// o il comando belay in Terminale. Tieni sveglio il Mac, lascia che torni in stop normalmente o controlla il suo stato. Allo scadere del timer, Belay torna su Auto.
+
+I nuovi preset per Cursor e Ollama tengono sveglio il Mac mentre Cursor lavora o un modello locale in Ollama genera una risposta. Attiva quelli che ti servono nelle Impostazioni.
+
+--- ZH ---
+
+通过快捷指令、belay:// 链接或终端中的 belay 命令控制 Belay。你可以让 Mac 保持唤醒、恢复正常睡眠，或查看当前状态。计时结束后，Belay 会恢复为“自动”模式。
+
+新增 Cursor 和 Ollama 预设，让 Mac 在 Cursor 工作或 Ollama 中的本地模型生成回答时保持唤醒。在设置中启用所需的预设即可。

@@ -102,6 +102,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         controller.start()
         self.controller = controller
+        ExternalControl.shared.attach(controller)
         self.statusItem = statusItem
         self.panel = panel
         // The mode is here because a clean-machine QA run has no other way to

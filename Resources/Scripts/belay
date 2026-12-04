@@ -1,0 +1,44 @@
+#!/bin/sh
+# The belay command: a shell around the belay:// links, for scripts and agents.
+# It asks the running app through LaunchServices and starts it if needed.
+
+usage() {
+    cat <<'TEXT'
+usage: belay hold [duration]   keep the Mac awake: 90s, 30m, 2h, or minutes;
+                               with no duration, until "belay release"
+       belay release           back to Auto: awake only while an agent works
+       belay status            prints "holding" or "idle"; exit code 0 or 1
+TEXT
+}
+
+case "${1:-}" in
+hold)
+    case "${2:-}" in
+    "") exec open -g "belay://hold" ;;
+    *[!0-9smh]*)
+        echo "belay: not a duration: $2" >&2
+        exit 64
+        ;;
+    *) exec open -g "belay://hold?for=$2" ;;
+    esac
+    ;;
+release)
+    exec open -g "belay://release"
+    ;;
+status)
+    # The system's own list of who is holding it awake is the honest answer.
+    if pmset -g assertions | grep -q '(Belay): .* named: "Belay"'; then
+        echo holding
+    else
+        echo idle
+        exit 1
+    fi
+    ;;
+-h | --help | help)
+    usage
+    ;;
+*)
+    usage >&2
+    exit 64
+    ;;
+esac

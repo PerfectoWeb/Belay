@@ -26,6 +26,14 @@ public struct GenericTarget: Sendable, Equatable, Codable, Identifiable {
     public var processName: String?
     /// The `session` a routed webhook report must carry to land on this target.
     public var webhookIdentifier: String?
+    /// Only changes whose path has this folder name in it count as work. For
+    /// a tool that keeps its transcripts beside files that churn while it is
+    /// merely open.
+    public var pathFilter: String?
+    /// With `processName`: the share of one core above which that process is
+    /// taken to be working. For a tool that writes nothing while it works,
+    /// such as a local model server.
+    public var busyAbove: Double?
     /// No change for this long ends the turn.
     public var inferredIdleAfter: TimeInterval
     /// FSEvents coalescing window.
@@ -37,6 +45,8 @@ public struct GenericTarget: Sendable, Equatable, Codable, Identifiable {
         watchedFolder: URL? = nil,
         processName: String? = nil,
         webhookIdentifier: String? = nil,
+        pathFilter: String? = nil,
+        busyAbove: Double? = nil,
         inferredIdleAfter: TimeInterval = 45,
         latency: TimeInterval = 1.0
     ) {
@@ -45,6 +55,8 @@ public struct GenericTarget: Sendable, Equatable, Codable, Identifiable {
         self.watchedFolder = watchedFolder
         self.processName = processName?.isEmpty == true ? nil : processName
         self.webhookIdentifier = webhookIdentifier?.isEmpty == true ? nil : webhookIdentifier
+        self.pathFilter = pathFilter?.isEmpty == true ? nil : pathFilter
+        self.busyAbove = busyAbove.map { min(max($0, 0.01), 16) }
         let quiet = Self.quietPeriodRange
         self.inferredIdleAfter = min(max(inferredIdleAfter, quiet.lowerBound), quiet.upperBound)
         self.latency = min(max(latency, 0.1), 5)

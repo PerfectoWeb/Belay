@@ -12,6 +12,7 @@ struct LidHoldTests {
         holding: Bool = true,
         lidClosed: Bool = false,
         hot: Bool = false,
+        reachable: Bool = false,
         at offset: TimeInterval = 0,
         monotonic: TimeInterval? = nil
     ) -> LidHold.Sample {
@@ -20,6 +21,7 @@ struct LidHoldTests {
             holding: holding,
             lidClosed: lidClosed,
             thermalSerious: hot,
+            stayReachable: reachable,
             now: start.addingTimeInterval(offset),
             monotonic: monotonic ?? offset)
     }
@@ -90,5 +92,36 @@ struct LidHoldTests {
         // an hour, and the flag must come down regardless.
         let stepped = sample(at: -86_400, monotonic: 3_601)
         #expect(lid.evaluate(stepped) == .release(.capReached))
+    }
+
+    @Test("Staying reachable on power holds with no work, and lets go when unplugged")
+    func reachableHoldsWithoutWork() {
+        var lid = LidHold()
+        #expect(lid.evaluate(sample(holding: false, reachable: true)) == .engage)
+        #expect(lid.evaluate(sample(holding: false, reachable: true, at: 15)) == nil)
+        #expect(lid.evaluate(sample(holding: false, reachable: false, at: 30)) == .release(.done))
+    }
+
+    @Test("The time cap does not run while staying reachable, and starts fresh after")
+    func reachableIsNotCapped() {
+        var lid = LidHold(cap: 100)
+        #expect(lid.evaluate(sample(reachable: true)) == .engage)
+        #expect(lid.evaluate(sample(reachable: true, at: 500)) == nil)
+        // Unplugged with work still running: the cap counts from here.
+        #expect(lid.evaluate(sample(reachable: false, at: 560)) == nil)
+        #expect(lid.evaluate(sample(reachable: false, at: 600)) == .release(.capReached))
+    }
+
+    @Test("Heat with the lid shut releases a reachable hold too, and it stays released")
+    func reachableStillYieldsToHeat() {
+        var lid = LidHold()
+        #expect(lid.evaluate(sample(holding: false, reachable: true)) == .engage)
+        #expect(
+            lid.evaluate(sample(holding: false, lidClosed: true, hot: true, reachable: true, at: 15))
+                == .release(.thermal))
+        #expect(lid.evaluate(sample(holding: false, lidClosed: true, reachable: true, at: 30)) == nil)
+        // Unplugging clears the flag; plugging back in is a fresh hold.
+        #expect(lid.evaluate(sample(holding: false, reachable: false, at: 45)) == nil)
+        #expect(lid.evaluate(sample(holding: false, reachable: true, at: 60)) == .engage)
     }
 }

@@ -2529,52 +2529,6 @@
         }
       }
     },
-    "A session that has finished is no longer reported as gone quiet a quarter of an hour later, whatever gets written to its transcript afterwards.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine fertige Sitzung wird nicht mehr eine Viertelstunde später als verstummt gemeldet, egal was danach in ihr Protokoll geschrieben wird."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A session that has finished is no longer reported as gone quiet a quarter of an hour later, whatever gets written to its transcript afterwards."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una sesión que ha terminado ya no se informa como en silencio un cuarto de hora después, se escriba lo que se escriba luego en su transcripción."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une session terminée n'est plus signalée comme silencieuse un quart d'heure plus tard, quoi qu'il s'écrive ensuite dans sa transcription."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una sessione conclusa non viene più segnalata come silenziosa un quarto d'ora dopo, qualunque cosa venga scritta poi nella sua trascrizione."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Завершённая сессия больше не объявляется затихшей через четверть часа, что бы ни дописывалось в её журнал после."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已完成的会话不会再在一刻钟后被报告为没有动静，无论之后向其记录中写入什么。"
-          }
-        }
-      }
-    },
     "A session waits for you": {
       "extractionState": "manual",
       "localizations": {
@@ -4579,6 +4533,52 @@
         }
       }
     },
+    "Automation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisierung"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatización"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisation"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automazione"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматизация"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动化"
+          }
+        }
+      }
+    },
     "Average use above": {
       "localizations": {
         "de": {
@@ -6118,6 +6118,52 @@
         }
       }
     },
+    "Belay is still starting. Try again in a moment.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay startet noch. Versuch es gleich noch einmal."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay is still starting. Try again in a moment."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay aún se está iniciando. Inténtalo de nuevo en un momento."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay démarre encore. Réessayez dans un instant."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay si sta ancora avviando. Riprova tra un momento."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay ещё запускается. Повторите через несколько секунд."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay 仍在启动。请稍后再试。"
+          }
+        }
+      }
+    },
     "Belay is switched off, so it will not hold sleep at all.": {
       "extractionState": "manual",
       "localizations": {
@@ -6861,52 +6907,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Belay 只读取智能体会话文件中足以判断它是否在工作的部分。绝不读取你的提示词，绝不读取你的代码，关于你的任何信息都不会离开这台 Mac。它只在两种情况下使用网络：每天检查一次是否有新版本（可以关闭），以及在你请求时下载新版本。"
-          }
-        }
-      }
-    },
-    "Belay refreshes the lid helper's registration at every launch, so keeping your Mac awake with the lid closed survives each update.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay erneuert die Registrierung des Deckel-Helfers bei jedem Start, damit das Wachhalten bei geschlossenem Deckel jedes Update übersteht."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay refreshes the lid helper's registration at every launch, so keeping your Mac awake with the lid closed survives each update."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay renueva el registro del ayudante de la tapa en cada inicio, para que mantener el Mac despierto con la tapa cerrada sobreviva a cada actualización."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay renouvelle l'enregistrement de l'assistant du capot à chaque lancement, pour que garder le Mac éveillé capot fermé survive à chaque mise à jour."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay rinnova la registrazione dell'assistente del coperchio a ogni avvio, così tenere sveglio il Mac a coperchio chiuso sopravvive a ogni aggiornamento."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay обновляет регистрацию помощника при каждом запуске, поэтому удержание Mac с закрытой крышкой переживает каждое обновление."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belay 在每次启动时都会刷新合盖助手的注册，因此合盖保持唤醒在每次更新后仍然有效。"
           }
         }
       }
@@ -8637,6 +8637,52 @@
         }
       }
     },
+    "Control Belay from your scripts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steuere Belay per Skript"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Control Belay from your scripts"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controla Belay desde tus scripts"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrôlez Belay depuis vos scripts"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controlla Belay dai tuoi script"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Управляйте Belay из скриптов"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用脚本控制 Belay"
+          }
+        }
+      }
+    },
     "Copied": {
       "extractionState": "manual",
       "localizations": {
@@ -8870,6 +8916,52 @@
         }
       }
     },
+    "Copy Install Command": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationsbefehl kopieren"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Install Command"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar comando de instalación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier la commande d'installation"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia comando di installazione"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать команду установки"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制安装命令"
+          }
+        }
+      }
+    },
     "Copy card and link": {
       "extractionState": "manual",
       "localizations": {
@@ -8960,6 +9052,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法连接更新服务。"
+          }
+        }
+      }
+    },
+    "Cursor and Ollama": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor und Ollama"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor and Ollama"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor y Ollama"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor et Ollama"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor e Ollama"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor и Ollama"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cursor 和 Ollama"
           }
         }
       }
@@ -11613,6 +11751,52 @@
         }
       }
     },
+    "Is Belay Keeping Mac Awake": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hält Belay den Mac wach"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is Belay Keeping Mac Awake"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay mantiene despierto el Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay garde-t-il le Mac éveillé"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay tiene sveglio il Mac"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay не даёт Mac уснуть?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belay 是否让 Mac 保持唤醒"
+          }
+        }
+      }
+    },
     "It needs an answer from you before it can carry on.": {
       "extractionState": "manual",
       "localizations": {
@@ -11656,6 +11840,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要你回应后才能继续。"
+          }
+        }
+      }
+    },
+    "Keep Mac Awake": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac wach halten"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Mac Awake"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantener el Mac despierto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garder le Mac éveillé"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tieni sveglio il Mac"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не давать Mac уснуть"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 Mac 保持唤醒"
           }
         }
       }
@@ -11845,6 +12075,52 @@
         }
       }
     },
+    "Keep your Mac reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Mac bleibt erreichbar"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your Mac reachable"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén tu Mac accesible"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardez votre Mac accessible"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantieni il Mac raggiungibile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохраните доступ к Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接通电源时保持可访问"
+          }
+        }
+      }
+    },
     "Keeping %@ ready": {
       "localizations": {
         "de": {
@@ -12027,6 +12303,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "在智能体工作时让 Mac 保持唤醒。"
+          }
+        }
+      }
+    },
+    "Keeps your Mac awake for a set time, or until you let it sleep again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hält deinen Mac für eine bestimmte Zeit wach oder bis du ihn wieder schlafen lässt."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps your Mac awake for a set time, or until you let it sleep again."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantiene el Mac despierto durante un tiempo fijo o hasta que lo dejes reposar de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garde votre Mac éveillé pendant une durée donnée, ou jusqu'à ce que vous le laissiez se mettre en veille."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiene sveglio il Mac per un tempo stabilito o finché non lo lasci andare in stop."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не даёт Mac уснуть заданное время или пока вы снова не разрешите ему спать."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 Mac 在设定时间内保持唤醒，或直到你让它进入睡眠。"
           }
         }
       }
@@ -12307,6 +12629,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "不占用蓝牙耳机"
+          }
+        }
+      }
+    },
+    "Leave empty to keep awake until you run Let Mac Sleep.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer lassen, um wach zu bleiben, bis du „Mac schlafen lassen“ ausführst."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave empty to keep awake until you run Let Mac Sleep."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjalo vacío para mantenerlo despierto hasta que ejecutes «Dejar reposar el Mac»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laissez vide pour rester éveillé jusqu'à l'exécution de « Laisser le Mac se mettre en veille »."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lascia vuoto per restare sveglio finché non esegui «Lascia andare in stop il Mac»."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оставьте пустым, чтобы Mac не спал, пока вы не запустите «Разрешить Mac спать»."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "留空则保持唤醒，直到你运行“让 Mac 进入睡眠”。"
           }
         }
       }
@@ -12682,6 +13050,52 @@
         }
       }
     },
+    "Let Mac Sleep": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac schlafen lassen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let Mac Sleep"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dejar reposar el Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laisser le Mac se mettre en veille"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lascia andare in stop il Mac"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить Mac спать"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 Mac 进入睡眠"
+          }
+        }
+      }
+    },
     "Let's go": {
       "extractionState": "manual",
       "localizations": {
@@ -12725,52 +13139,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "开始吧"
-          }
-        }
-      }
-    },
-    "Lid Hold works again after an update": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Arbeiten bei geschlossenem Deckel funktioniert nach einem Update wieder"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lid Hold works again after an update"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El trabajo con la tapa cerrada vuelve a funcionar tras una actualización"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le travail capot fermé fonctionne à nouveau après une mise à jour"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Il lavoro a coperchio chiuso funziona di nuovo dopo un aggiornamento"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Работа с закрытой крышкой снова действует после обновления"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "合盖工作在更新后恢复正常"
           }
         }
       }
@@ -13653,6 +14021,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "v%@ 新增"
+          }
+        }
+      }
+    },
+    "New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Voreinstellungen halten deinen Mac wach, während Cursor arbeitet oder ein lokales Modell in Ollama eine Antwort erzeugt. Du findest sie in den Einstellungen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los nuevos ajustes predefinidos en Ajustes mantienen tu Mac despierto mientras Cursor trabaja o un modelo local en Ollama genera una respuesta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les nouveaux préréglages dans les Réglages gardent votre Mac éveillé pendant que Cursor travaille ou qu’un modèle local dans Ollama génère une réponse."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I nuovi preset nelle Impostazioni tengono sveglio il Mac mentre Cursor lavora o un modello locale in Ollama genera una risposta."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новые пресеты в Настройках не дают Mac уснуть, пока Cursor работает или локальная модель в Ollama генерирует ответ."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置中新增 Cursor 和 Ollama 预设，让 Mac 在 Cursor 工作或 Ollama 中的本地模型生成回答时保持唤醒。"
           }
         }
       }
@@ -15004,52 +15418,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "提醒"
-          }
-        }
-      }
-    },
-    "Nudge trusts a finished session": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Anstoß vertraut einer fertigen Sitzung"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nudge trusts a finished session"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aviso confía en una sesión terminada"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rappel fait confiance à une session terminée"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Promemoria si fida di una sessione conclusa"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "«Напоминание» верит завершённой сессии"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提醒信任已完成的会话"
           }
         }
       }
@@ -17756,6 +18124,52 @@
         }
       }
     },
+    "Returns Belay to Auto: your Mac stays awake only while an agent is working.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stellt Belay zurück auf Automatik: Dein Mac bleibt nur wach, solange ein Agent arbeitet."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Returns Belay to Auto: your Mac stays awake only while an agent is working."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devuelve Belay a Auto: el Mac sigue despierto solo mientras trabaja un agente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remet Belay sur Auto : votre Mac reste éveillé seulement pendant qu'un agent travaille."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riporta Belay su Auto: il Mac resta sveglio solo mentre un agente lavora."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возвращает Belay в режим «Авто»: Mac не спит, только пока работает агент."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将 Belay 恢复为自动：仅在智能体工作时让 Mac 保持唤醒。"
+          }
+        }
+      }
+    },
     "Rules…": {
       "localizations": {
         "de": {
@@ -18308,6 +18722,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "共享卡片、摘要和 Belay 的链接"
+          }
+        }
+      }
+    },
+    "Shortcuts actions and belay:// links work with no setup. For the belay command, paste this line into Terminal once.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurzbefehle-Aktionen und belay://-Links funktionieren ohne Einrichtung. Für den Befehl belay füge diese Zeile einmal im Terminal ein."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcuts actions and belay:// links work with no setup. For the belay command, paste this line into Terminal once."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las acciones de Atajos y los enlaces belay:// funcionan sin configurar nada. Para el comando belay, pega esta línea una vez en Terminal."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les actions Raccourcis et les liens belay:// fonctionnent sans réglage. Pour la commande belay, collez cette ligne une fois dans Terminal."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le azioni di Comandi Rapidi e i link belay:// funzionano senza configurazione. Per il comando belay, incolla questa riga una volta nel Terminale."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Действия для Команд и ссылки belay:// работают без настройки. Для команды belay вставьте эту строку в Терминал один раз."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷指令操作和 belay:// 链接无需设置即可使用。要使用 belay 命令，请在终端中粘贴一次这行命令。"
           }
         }
       }
@@ -19526,6 +19986,52 @@
         }
       }
     },
+    "Stay reachable on power": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Am Netzteil erreichbar bleiben"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay reachable on power"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir accesible con el cargador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rester joignable sur secteur"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resta raggiungibile con l'alimentatore"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оставаться на связи от сети"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接通电源时保持可访问"
+          }
+        }
+      }
+    },
     "Staying awake until the timer below runs out.": {
       "extractionState": "manual",
       "localizations": {
@@ -20130,6 +20636,52 @@
         }
       }
     },
+    "Tells you whether Belay is keeping your Mac awake right now.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sagt dir, ob Belay deinen Mac gerade wach hält."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tells you whether Belay is keeping your Mac awake right now."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica si Belay mantiene el Mac despierto en este momento."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indique si Belay garde votre Mac éveillé en ce moment."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica se Belay sta tenendo sveglio il Mac in questo momento."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сообщает, не даёт ли Belay сейчас уснуть вашему Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "告诉你 Belay 此刻是否在让 Mac 保持唤醒。"
+          }
+        }
+      }
+    },
     "The App Store keeps Belay up to date and tells you when a new version is ready. Belay itself never connects out to the internet.": {
       "extractionState": "manual",
       "localizations": {
@@ -20454,6 +21006,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "智能体没有完成就停了。可能需要重新登录。"
+          }
+        }
+      }
+    },
+    "The duration has to be longer than zero.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Dauer muss größer als null sein."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The duration has to be longer than zero."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La duración tiene que ser mayor que cero."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La durée doit être supérieure à zéro."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La durata deve essere maggiore di zero."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Длительность должна быть больше нуля."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长必须大于零。"
           }
         }
       }
@@ -21622,6 +22220,52 @@
         }
       }
     },
+    "Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutze Kurzbefehle, belay://-Links oder den Befehl belay im Terminal, um deinen Mac für eine bestimmte Zeit wach zu halten. Nach Ablauf des Timers wechselt Belay zurück zu Automatik."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa Atajos, enlaces belay:// o el comando belay en Terminal para mantener tu Mac despierto durante el tiempo que elijas. Cuando termina el temporizador, Belay vuelve a Auto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisez Raccourcis, les liens belay:// ou la commande belay dans Terminal pour garder votre Mac éveillé pendant la durée choisie. À la fin du minuteur, Belay revient en mode Auto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa Comandi Rapidi, i link belay:// o il comando belay in Terminale per tenere sveglio il Mac per il tempo che scegli. Allo scadere del timer, Belay torna su Auto."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используйте «Команды», ссылки belay:// или команду belay в Терминале, чтобы Mac не засыпал заданное время. По окончании таймера Belay возвращается в режим «Авто»."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过快捷指令、belay:// 链接或终端中的 belay 命令，让 Mac 在指定时间内保持唤醒。计时结束后，Belay 会恢复为“自动”模式。"
+          }
+        }
+      }
+    },
     "Version %@ (%@)": {
       "extractionState": "manual",
       "localizations": {
@@ -22697,6 +23341,52 @@
         }
       }
     },
+    "While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Am Netzteil bleibt der Mac auch ohne arbeitenden Agent wach, damit du ihn von einem anderen Gerät erreichst. Bei Hitze darf er trotzdem schlafen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con el cargador conectado, el Mac sigue despierto aunque ningún agente trabaje, para que puedas acceder desde otro dispositivo. Si se calienta, entra en reposo igualmente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur secteur, le Mac reste éveillé même sans agent au travail, pour rester joignable depuis un autre appareil. S'il chauffe, il se met quand même en veille."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con l'alimentatore collegato, il Mac resta sveglio anche senza agenti al lavoro, così puoi raggiungerlo da un altro dispositivo. Se si scalda, va comunque in stop."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пока Mac подключён к сети, он не спит даже без работающих агентов, чтобы к нему можно было подключиться с другого устройства. При перегреве он всё равно уснёт."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接通电源时，即使没有智能体在工作，Mac 也保持唤醒，方便从其他设备访问。过热时仍会进入睡眠。"
+          }
+        }
+      }
+    },
     "While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.": {
       "localizations": {
         "de": {
@@ -22785,6 +23475,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "在您离开期间"
+          }
+        }
+      }
+    },
+    "With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit „Arbeiten bei geschlossenem Deckel“ kann dein Mac am Netzteil wach bleiben, damit du von einem anderen Gerät darauf zugreifen kannst. Wird er zu heiß, kann er weiterhin in den Ruhezustand wechseln."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con «Trabajo con la tapa cerrada» activado, tu Mac puede seguir despierto mientras esté enchufado para que accedas a él desde otro dispositivo. Si se calienta demasiado, puede entrar en reposo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec « Travail capot fermé » activé, votre Mac peut rester éveillé tant qu’il est branché, pour vous permettre d’y accéder depuis un autre appareil. Il peut toujours se mettre en veille s’il chauffe trop."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con «Lavoro a coperchio chiuso» attivo, il Mac può restare sveglio mentre è collegato all’alimentazione, così puoi accedervi da un altro dispositivo. Può comunque andare in stop se si scalda troppo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При включённой работе с закрытой крышкой Mac может не спать, пока подключён к питанию, чтобы вы могли подключиться к нему с другого устройства. При перегреве переход в сон по-прежнему возможен."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启合盖工作后，Mac 可在接通电源时保持唤醒，方便你从其他设备访问。温度过高时，仍可进入睡眠。"
           }
         }
       }

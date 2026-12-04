@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-04
+
+### Added
+
+- Automation. Three Shortcuts actions (Keep Mac Awake, Let Mac Sleep, Is
+  Belay Keeping Mac Awake), `belay://hold` and `belay://release` links, and a
+  `belay` command for scripts and agents. All of them do what the mode picker
+  does; a timed hold returns to Auto when its time runs out. See
+  [docs/AUTOMATION.md](docs/AUTOMATION.md).
+- Cursor preset: watches the agent transcripts Cursor keeps under
+  `~/.cursor/projects`, and only those, so the editor being open is not read
+  as work.
+- Ollama preset: holds while Ollama is generating, judged by
+  the processor time of its processes, since a model server writes no files
+  while it works. Any tool can be watched the same way.
+- Stay reachable on power, direct build: with Closed-lid hold on, the Mac
+  stays awake while plugged in even with no agent working, so it can be
+  reached from another device. Heat still lets it sleep.
+
 ## [2.1.1] - 2026-10-06
 
 ### Fixed

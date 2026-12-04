@@ -18,7 +18,7 @@
 %lld hours %lld minutes,Panel,translated,%lld %lld,%lld hours %lld minutes,%lld ч %lld мин
 %lld minutes,"App, Panel",translated,%lld,%lld minutes,%lld мин
 %lld more,"Panel, Settings",translated,%lld,%lld more,ещё %lld
-%lld seconds,Panel,translated,%lld,%lld seconds,%lld с
+%lld seconds,"App, Panel",translated,%lld,%lld seconds,%lld с
 %lld sessions,"Panel, Statistics",translated,%lld,%lld sessions,%lld сессий
 "%lld sessions in total, including subagents",Panel,translated,%lld,"%lld sessions in total, including subagents","всего %lld сессий, включая подагентов"
 %lld subagents,Panel,translated,%lld,%lld subagents,подагентов: %lld
@@ -53,7 +53,6 @@ A run finishes,Settings,translated,,A run finishes,Запуск завершил
 "A session appears here once it ends, if it ran for at least a minute.",Statistics,translated,,"A session appears here once it ends, if it ran for at least a minute.","Сессия появится здесь после завершения, если проработала хотя бы минуту."
 A session goes quiet,Settings,translated,,A session goes quiet,Сессия замолчала
 "A session stopped responding without finishing, usually because the CLI needs input or was closed.",Settings: Notifications,translated,,"A session stopped responding without finishing, usually because the CLI needs input or was closed.","Сессия перестала отвечать, не завершившись. Обычно CLI ждёт ввода или был закрыт."
-"A session that has finished is no longer reported as gone quiet a quarter of an hour later, whatever gets written to its transcript afterwards.",App,translated,,"A session that has finished is no longer reported as gone quiet a quarter of an hour later, whatever gets written to its transcript afterwards.","Завершённая сессия больше не объявляется затихшей через четверть часа, что бы ни дописывалось в её журнал после."
 A session waits for you,Settings,translated,,A session waits for you,Сессия ждёт вас
 A short note when you change mode by hand. Turning off interface sounds in System Settings silences these too.,Settings: General,translated,,Plays a short sound when you change modes manually. Respects your system sound settings.,Нейтральное звуковое сопровождение по интерфейсу. Учитывает настройки системных звуков.
 A sound and a reminder when an agent finishes or waits for you.,App,translated,,A sound and a reminder when an agent finishes or waits for you.,"Звук и напоминание, когда агент закончил или ждёт вас."
@@ -97,6 +96,7 @@ Approve the helper in Login Items so it can hold the lid.,Settings,translated,,A
 Approved so far: %lld,App,translated,%lld,Approved so far: %lld,Подтверждено: %lld
 Auto,"App, Detection, Menu bar, Panel, Settings, Settings: General",translated,,Auto,Авто
 Auto Allow,App,translated,,Auto Allow,Автоподтверждение
+Automation,"Settings, Settings: General",translated,,Automation,Автоматизация
 Average use above,Settings,translated,,Average use above,Средняя загрузка выше
 "Averaging %lld%% of a core while %@ is idle, running for %@",App,translated,%lld %@ %@,"Averaging %lld%% of a core while %@ is idle, running for %@","В среднем %lld%% ядра, пока %@ бездействует, работает уже %@"
 Awake %@ so far,Panel,translated,%@,Awake for %@,Mac не спит %@
@@ -133,6 +133,7 @@ Belay has to reopen to change language.,Settings: General,translated,,Belay need
 Belay is keeping your Mac awake: always on.,Menu bar,translated,,Always On is keeping your Mac awake.,Режим «Всегда включено» не даёт Mac уснуть.
 Belay is keeping your Mac awake: an agent is working.,Menu bar,translated,,Belay is keeping your Mac awake while an agent works.,"Belay не даёт Mac уснуть, пока работает агент."
 Belay is off. Your Mac will sleep normally.,Menu bar,translated,,Belay is off. Your Mac will sleep normally.,Belay выключен. Mac будет засыпать как обычно.
+Belay is still starting. Try again in a moment.,App,translated,,Belay is still starting. Try again in a moment.,Belay ещё запускается. Повторите через несколько секунд.
 "Belay is switched off, so it will not hold sleep at all.",Panel,needs_review,,Belay won't keep your Mac awake.,Belay не будет держать Mac бодрым.
 Belay is up to date.,Settings: General,translated,,Belay is up to date.,У вас последняя версия Belay.
 Belay is watching. Nothing is running right now.,Panel,translated,,Belay is watching. No agents are running.,Belay следит. Сейчас ни один агент не работает.
@@ -149,7 +150,6 @@ Belay reached its maximum awake time and stopped keeping your Mac awake.,Setting
 "Belay reached the longest stretch you allow it to hold, so it stopped.",Panel,needs_review,,The maximum awake time was reached.,Достигнут предел времени без сна.
 "Belay reads only enough of your agent's session files to know whether it is running. Never your prompts, never your code, and nothing about you leaves this Mac.",Settings,translated,,Belay reads only the session data it needs to tell whether an agent is working. It never reads your prompts or code. Everything stays on this Mac.,"Belay читает только данные сессии, необходимые, чтобы понять, работает ли агент. Ваши промпты и код он не читает. Всё остаётся на этом Mac."
 "Belay reads only enough of your agent's session files to know whether it is running. Never your prompts, never your code, and nothing about you leaves this Mac. It uses the network twice: a daily check for a newer version, which you can switch off, and the download itself when you ask for one.",Settings,translated,,"Belay reads only enough of your agent's session files to know whether it is running. Never your prompts, never your code, and nothing about you leaves this Mac. It uses the network twice: a daily check for a newer version, which you can switch off, and the download itself when you ask for one.","Belay читает из файлов сессии вашего агента ровно столько, чтобы понять, работает ли он. Никогда ваши промпты, никогда ваш код, и ничего о вас не покидает этот Mac. Сеть используется дважды: ежедневная проверка новой версии, которую можно отключить, и сама загрузка, когда вы её запросите."
-"Belay refreshes the lid helper's registration at every launch, so keeping your Mac awake with the lid closed survives each update.",App,translated,,"Belay refreshes the lid helper's registration at every launch, so keeping your Mac awake with the lid closed survives each update.","Belay обновляет регистрацию помощника при каждом запуске, поэтому удержание Mac с закрытой крышкой переживает каждое обновление."
 "Belay saves crash, freeze, and error reports locally. Nothing is sent automatically. You decide what to share when reporting a problem.",Settings,translated,,"Saves crash, freeze, and error reports locally. Nothing is sent automatically.","Отчёты о сбоях, зависаниях и ошибках сохраняются локально. Данные не отправляются никуда, они служат инструментом для разработчиков и баг-репортеров."
 Belay still works in Always on and Off modes,Welcome,translated,,You can still use Always On or Off.,Режимы «Всегда» и «Выключен» по-прежнему доступны.
 Belay stopped holding,"App, Menu bar, Panel, Settings: Notifications",translated,,Belay stopped holding,Belay перестал удерживать
@@ -184,16 +184,19 @@ Click to see what changed and install it whenever you like.,Settings: Notificati
 Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,"Cline ещё не запускал здесь ни одной сессии. Belay начнёт следить сам, как только это произойдёт."
 Cline is not installed on this Mac.,Settings: Providers,translated,,Cline is not installed on this Mac.,Cline не установлен на этом Mac.
 Close,"App, Detection, Panel, Settings, Settings: Providers, Welcome",translated,,Close,Закрыть
-Closed-lid hold,Settings,translated,,Closed-lid hold,Работа с закрытой крышкой
+Closed-lid hold,"App, Settings",translated,,Closed-lid hold,Работа с закрытой крышкой
 Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,"Codex ещё не запускал здесь ни одной сессии. Belay начнёт следить сам, как только это произойдёт."
 Codex is not installed on this Mac.,Settings: Providers,translated,,Codex is not installed on this Mac.,Codex не установлен на этом Mac.
-Copied,Statistics,translated,,Copied,Скопировано
+Control Belay from your scripts,App,translated,,Control Belay from your scripts,Управляйте Belay из скриптов
+Copied,"Settings, Statistics",translated,,Copied,Скопировано
 Copies the card image and the summary text together,Statistics,translated,,Copies the card and summary together,Копирует карточку вместе со сводкой
 Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,"Copilot ещё не запускал здесь ни одной сессии. Belay начнёт следить сам, как только это произойдёт."
 Copilot is not installed on this Mac.,Settings: Providers,translated,,Copilot is not installed on this Mac.,Copilot не установлен на этом Mac.
 Copy,"App, Detection, Settings, Settings: Providers, Statistics",translated,,Copy,Копировать
+Copy Install Command,Settings,translated,,Copy Install Command,Скопировать команду установки
 Copy card and link,Statistics,needs_review,,Copy card and link,Скопировать
 Could not reach the update service.,Settings: General,translated,,Could not reach the update service.,Не удалось связаться со службой обновлений.
+Cursor and Ollama,App,translated,,Cursor and Ollama,Cursor и Ollama
 Custom…,Panel,translated,,Custom…,Другое…
 Detection health,(unused),translated,,Detection status,Статус детекции
 Diagnostics,"App, Detection, Settings, Settings: Notifications, Settings: Providers",translated,,Diagnostics,Диагностика
@@ -251,21 +254,26 @@ In the panel,Settings: Behaviour,translated,,In the panel,В панели
 Include screen recordings,Settings,translated,,Include screen recordings,Включая записи экрана
 Install,"App, Detection, Settings, Settings: Providers",translated,,Install,Установить
 Installed,"App, Detection, Settings: Providers",translated,,Installed,Установленные
+Is Belay Keeping Mac Awake,App,translated,,Is Belay Keeping Mac Awake,Belay не даёт Mac уснуть?
 It needs an answer from you before it can carry on.,Panel,needs_review,,It needs an answer before it can continue.,"Ему нужен ваш ответ, чтобы продолжить."
+Keep Mac Awake,App,translated,,Keep Mac Awake,Не давать Mac уснуть
 Keep crash reports on this Mac,Settings,translated,,Save diagnostic reports on this Mac,Сохранять логи на этом Mac
 Keep display awake,Settings: Behaviour,translated,,Keep display awake,Не гасить дисплей
 Keep tagged or edited screenshots,Settings,translated,,Keep tagged or edited screenshots,Не трогать снимки с тегами и отредактированные
 Keep your Mac awake,Panel,translated,,Keep your Mac awake,Не давать Mac уснуть
+Keep your Mac reachable,App,translated,,Keep your Mac reachable,Сохраните доступ к Mac
 Keeping %@ ready,App,translated,%@,Keeping %@ ready,%@ наготове
 Keeping the display off saves power and won't interrupt your agent.,Settings: Behaviour,translated,,Keeping the display off saves power and won't interrupt your agent.,Выключенный дисплей экономит энергию и не мешает работе агента.
 Keeping your Mac awake,Panel,translated,,Keeping your Mac awake,Не даём Mac уснуть
 Keeps your Mac awake exactly as long as your agent is working.,Settings: About,needs_review,,Keeps your Mac awake while your agent works.,"Belay не даст вашему Mac заснуть, пока работают AI-агенты."
+"Keeps your Mac awake for a set time, or until you let it sleep again.",App,translated,,"Keeps your Mac awake for a set time, or until you let it sleep again.",Не даёт Mac уснуть заданное время или пока вы снова не разрешите ему спать.
 Keeps your Mac awake while your agent works.,Welcome,translated,,Keeps your Mac awake while your agent works.,"Не даёт Mac уснуть, пока работает ваш агент."
 Keeps your Mac awake with the lid closed. Ends at the awake limit or if your Mac gets too warm.,Settings,translated,,Keeps your Mac awake with the lid closed. Ends at the awake limit or if your Mac gets too warm.,Не даёт Mac уснуть с закрытой крышкой. Завершается при достижении лимита бодрствования или если Mac перегревается.
 Kept awake for %@ since Belay started,Panel,translated,%@,Kept awake for %@ since launch,Не давал Mac уснуть в течение %@ с момента запуска
 LAST 14 DAYS,Statistics,translated,,LAST 14 DAYS,ПОСЛЕДНИЕ 14 ДНЕЙ
 Language,Settings: General,translated,,Language,Язык
 Leave Bluetooth headphones alone,Settings,translated,,Leave Bluetooth headphones alone,Не трогать наушники Bluetooth
+Leave empty to keep awake until you run Let Mac Sleep.,App,translated,,Leave empty to keep awake until you run Let Mac Sleep.,"Оставьте пустым, чтобы Mac не спал, пока вы не запустите «Разрешить Mac спать»."
 Left behind,"App, Settings",translated,,Left behind,Оставлено
 Left behind by an agent,App,translated,,Left behind by an agent,Оставлено агентом
 Left behind: %lld,App,translated,%lld,Left behind: %lld,Оставлено: %lld
@@ -274,8 +282,8 @@ Let Belay read your ~/.claude folder so it can tell when Claude Code is working.
 Let Belay read your ~/.cline folder so it can tell when Cline is working.,"Settings: Providers, Welcome",translated,,Allow access to ~/.cline so Belay can tell when Cline is working.,"Разрешите доступ к ~/.cline, чтобы Belay видел, когда Cline работает."
 Let Belay read your ~/.codex folder so it can tell when Codex is working.,"Settings: Providers, Welcome",translated,,Allow access to ~/.codex so Belay can tell when Codex is working.,"Разрешите доступ к ~/.codex, чтобы Belay видел, когда Codex работает."
 Let Belay read your ~/.copilot folder so it can tell when Copilot is working.,"Settings: Providers, Welcome",translated,,Allow access to ~/.copilot so Belay can tell when Copilot is working.,"Разрешите доступ к ~/.copilot, чтобы Belay видел, когда Copilot работает."
+Let Mac Sleep,App,translated,,Let Mac Sleep,Разрешить Mac спать
 Let's go,(unused),translated,,Let's go,Поехали
-Lid Hold works again after an update,App,translated,,Lid Hold works again after an update,Работа с закрытой крышкой снова действует после обновления
 List processes running hot,Settings,translated,,List processes running hot,Показывать процессы с высокой нагрузкой
 Listening for your agents,App,translated,,Listening for your agents,Следит за вашими агентами
 Local only,Settings: About,translated,,Local only,Локально
@@ -295,6 +303,7 @@ Never,"App, Detection, Panel, Settings, Settings: General, Settings: Providers, 
 Never checked.,Settings: General,translated,,Never checked.,Ещё не проверялось.
 Never hold sleep.,Panel,translated,,Never keep the Mac awake.,Никогда не мешать Mac уснуть.
 New in v%@,App,translated,%@,New in v%@,Новое в v%@
+New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,App,translated,,New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,"Новые пресеты в Настройках не дают Mac уснуть, пока Cursor работает или локальная модель в Ollama генерирует ответ."
 New version,Settings: Notifications,translated,,New version,Новая версия
 Nice one,(unused),translated,,Nice one,Славно
 Night dimming,"App, Settings",translated,,Night dimming,Приглушать экран
@@ -324,7 +333,6 @@ Notify when a new version is out,Settings: Notifications,translated,,Notify when
 Notify when an agent goes quiet,Settings: Notifications,translated,,Notify when an agent goes quiet,"Уведомлять, когда агент замолкает"
 Notify when an agent needs you,Settings: Notifications,translated,,Notify when an agent needs you,"Уведомлять, когда агенту нужны вы"
 Nudge,"App, Detection, Settings, Settings: Notifications",translated,,Nudge,Напоминание
-Nudge trusts a finished session,App,translated,,Nudge trusts a finished session,«Напоминание» верит завершённой сессии
 Numbers stay on this Mac unless you share them.,Statistics,needs_review,,Numbers stay on this Mac unless you share them.,"Статистика никуда не отправляется, пока вы сами ею не поделитесь."
 Off,"App, Detection, Menu bar, Panel, Settings, Settings: Providers, Welcome",translated,,Off,Выключен
 "On battery, Belay lets your Mac sleep at %lld%%.",Settings: Behaviour,translated,%lld,"On battery, Belay lets your Mac sleep at %lld%%.","При работе от батареи Belay разрешает Mac заснуть, когда заряд менее %lld%%."
@@ -383,6 +391,7 @@ Report a bug,Settings: About,translated,,Report a bug,Нашёл ошибку
 Report an Issue,Settings,translated,,Report an Issue,Сообщить о проблеме
 Requests for local sites,Settings,translated,,Requests for local sites,Запросы для локальных сайтов
 Reset…,Statistics,needs_review,,Reset…,Сбросить…
+Returns Belay to Auto: your Mac stays awake only while an agent is working.,App,translated,,Returns Belay to Auto: your Mac stays awake only while an agent is working.,"Возвращает Belay в режим «Авто»: Mac не спит, только пока работает агент."
 Rules…,Settings,translated,,Rules…,Правила…
 Running hot,"App, Settings",translated,,Running hot,Нагрузка на процессор
 Running hot: %lld,App,translated,%lld,Running hot: %lld,Нагружают процессор: %lld
@@ -395,6 +404,7 @@ Settings,"App, Detection, Menu bar, Panel, Settings, Settings: Behaviour, Settin
 Settings…,Menu bar,translated,,Settings…,Настройки…
 Share,"App, Statistics",translated,,Share,Поделиться
 "Shares a card, a summary and a link to Belay",Statistics,translated,,"Shares the card, summary, and a link to Belay","Делится карточкой, сводкой и ссылкой на Belay"
+"Shortcuts actions and belay:// links work with no setup. For the belay command, paste this line into Terminal once.",Settings,translated,,"Shortcuts actions and belay:// links work with no setup. For the belay command, paste this line into Terminal once.",Действия для Команд и ссылки belay:// работают без настройки. Для команды belay вставьте эту строку в Терминал один раз.
 Shortens the sleep delay after your agent finishes.,Settings: Behaviour,translated,,Shortens the sleep delay after your agent finishes.,Сокращает задержку сна после завершения работы агента.
 Show Reports,Settings,translated,,Show Reports,Показать отчёты
 Show a banner when,Settings,translated,,Show a banner when,"Баннер, когда"
@@ -421,6 +431,7 @@ Start,"App, Detection, Panel, Settings, Settings: General, Settings: Providers, 
 Start watching,Welcome,translated,,Start Magic,Начать наблюдение
 Startup,"App, Settings: General, Settings: Providers",translated,,Startup,Запуск
 Statistics,"App, Detection, Menu bar, Panel, Settings, Settings: About, Statistics",translated,,Statistics,Статистика
+Stay reachable on power,Settings,translated,,Stay reachable on power,Оставаться на связи от сети
 Staying awake until the timer below runs out.,Panel,translated,,Staying awake until the timer below runs out.,"Mac не уснёт, пока не истечёт таймер ниже."
 Still running after the request: %lld. Try Activity Monitor.,App,translated,%lld,Still running after the request: %lld. Try Activity Monitor.,Всё ещё работают после запроса: %lld. Попробуйте «Мониторинг системы».
 Still waiting for you,App,translated,,Still waiting for you,Всё ещё ждёт вас
@@ -434,6 +445,7 @@ Switch off after,Settings,translated,,Switch off after,Выключать чер
 System,"App, Detection, Settings, Settings: General, Settings: Notifications, Settings: Providers",translated,,System,Системный
 Task finished,Settings: Notifications,translated,,Task finished,Задача завершена
 Tell me when something is left behind,Settings,translated,,Tell me when something is left behind,"Сообщать, когда что-то остаётся"
+Tells you whether Belay is keeping your Mac awake right now.,App,translated,,Tells you whether Belay is keeping your Mac awake right now.,"Сообщает, не даёт ли Belay сейчас уснуть вашему Mac."
 The App Store keeps Belay up to date and tells you when a new version is ready. Belay itself never connects out to the internet.,Settings: General,translated,,The App Store keeps Belay up to date and tells you when a new version is ready. Belay itself never connects out to the internet.,"App Store обновляет Belay сам и сообщает, когда готова новая версия. Само приложение наружу в интернет не ходит."
 The Mac ran hot for a while.,Settings: Notifications,translated,,The Mac ran hot for a while.,Какое-то время Mac работал с перегревом.
 "The Mac ran hot with the lid closed, so Belay let it sleep.",Settings: Notifications,translated,,"The Mac ran hot with the lid closed, so Belay let it sleep.","Mac перегрелся с закрытой крышкой, и Belay дал ему уснуть."
@@ -441,6 +453,7 @@ The agent in %@ finished a run of %@.,App,translated,%@ %@,The agent in %@ finis
 The agent in %@ has been waiting for %@.,App,translated,%@ %@,The agent in %@ has been waiting for %@.,Агент в %@ ждёт вас уже %@.
 The agent in %@ stopped without finishing. It may need signing in again.,Settings: Notifications,translated,%@,The agent in %@ stopped without finishing. It may need signing in again.,"Агент в %@ остановился, не закончив. Возможно, нужно снова войти в аккаунт."
 The agent stopped without finishing. It may need signing in again.,Settings: Notifications,translated,,The agent stopped without finishing. It may need signing in again.,"Агент остановился, не закончив. Возможно, нужно снова войти в аккаунт."
+The duration has to be longer than zero.,App,translated,,The duration has to be longer than zero.,Длительность должна быть больше нуля.
 The exact configuration Belay will add,Settings: Providers,translated,,What Belay will add,Что добавит Belay
 "The lid hold reached its time limit, so Belay let the Mac sleep.",Settings: Notifications,translated,,"The lid hold reached its time limit, so Belay let the Mac sleep.","Удержание с закрытой крышкой достигло лимита времени, и Belay дал Mac уснуть."
 The longest Belay will keep your Mac awake before letting go. You'll be notified when the limit is reached.,Settings: Behaviour,translated,,The longest Belay will keep your Mac awake before letting go. You'll be notified when the limit is reached.,Максимальное время удержания Mac бодрым. При достижении лимита Belay отправит вам уведомление.
@@ -466,6 +479,7 @@ Update Cline,Settings: Providers,translated,,Update Cline,Обновить в Cl
 Update Codex,Settings: Providers,translated,,Update Codex,Обновить в Codex
 Update Now,"App, Settings, Settings: General",translated,,Update Now,Обновить
 Update Now (v%@),App,translated,%@,Update Now (v%@),Обновить до v%@
+"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.",App,translated,,"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.","Используйте «Команды», ссылки belay:// или команду belay в Терминале, чтобы Mac не засыпал заданное время. По окончании таймера Belay возвращается в режим «Авто»."
 Version %@ (%@),Settings: About,translated,%@ %@,Version %@ (%@),Версия %@ (%@)
 Version %@ (%@) · %@,Settings: About,translated,%@ %@ %@,Version %@ (%@) · %@,Версия %@ (%@) · %@
 Version %@ is available.,Settings: General,translated,%@,Version %@ is available.,Доступна версия %@.
@@ -489,8 +503,10 @@ What's New,"App, Menu bar, Welcome",translated,,What's New,Что нового
 "When the work stops, your Mac sleeps as it always did. Your sleep settings are never changed.",Welcome,translated,,"When the work stops, your Mac sleeps as it always did. Your sleep settings are never changed.","Когда работа заканчивается, Mac засыпает как обычно. Ваши настройки сна не меняются."
 "While an Always on timer runs, the remaining time glows quietly on the dark display, the way a bedside clock would.",Settings,translated,,Shows the time left while an Always On timer is running.,"Показывает оставшееся время, когда включён таймер в режиме Always On (Всегда)."
 While holding,"Settings, Settings: Behaviour",translated,,While holding,Пока удерживает
+"While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.",Settings,translated,,"While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.","Пока Mac подключён к сети, он не спит даже без работающих агентов, чтобы к нему можно было подключиться с другого устройства. При перегреве он всё равно уснёт."
 "While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.",Settings,translated,,"While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.","Пока микрофон удерживается, macOS показывает оранжевую точку микрофона. Belay ничего не слушает: звук отбрасывается сразу, не записывается, не сохраняется и не отправляется."
 While you were away,Settings: Notifications,translated,,While you were away,Пока вас не было
+"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.",App,translated,,"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.","При включённой работе с закрытой крышкой Mac может не спать, пока подключён к питанию, чтобы вы могли подключиться к нему с другого устройства. При перегреве переход в сон по-прежнему возможен."
 "With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.",Settings: Providers,translated,%@,"With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.","С точным определением %@ сам сообщает Belay, когда работа началась, закончилась или ждёт вас. Определение становится мгновенным и надёжным."
 Working,"App, Detection, Panel, Settings: Providers",translated,,Working,Работает
 "Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.",Settings,translated,,"Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.","Работает в настольных приложениях Claude и Codex. Локальные сайты: localhost, имена с окончанием .local или .test и адреса в вашей собственной сети. Всё остальное ждёт вас."
@@ -530,7 +546,7 @@ recent sessions in this folder,Statistics,translated,,recent sessions in this fo
 runs rescued,Statistics,needs_review,,runs saved,запусков спасено
 runs watched,Statistics,needs_review,,runs watched,всего запусков
 search,"App, Detection, Panel",translated,,search,поиск
-shell,"App, Detection, Panel, Settings: General, Settings: Providers",translated,,shell,shell
+shell,"App, Detection, Panel, Settings, Settings: General, Settings: Providers",translated,,shell,shell
 tool,"App, Detection, Menu bar, Panel, Settings, Settings: About, Settings: Providers, Statistics",translated,,tool,тулза
 total held,Statistics,translated,,awake time,время без сна
 web,"App, Detection, Panel, Settings, Settings: About, Settings: Providers",translated,,web,серфинг

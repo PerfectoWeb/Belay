@@ -46,6 +46,7 @@ enum SettingsKey: String, CaseIterable {
     case nightDimmingLevel
     case nightDimmingShowsTimer
     case lidHold
+    case lidHoldOnPower
 
     static var settingKeys: [SettingsKey] { allCases.filter { $0 != .schemaVersion } }
 }
@@ -166,6 +167,7 @@ extension SettingsValues {
         nightDimmingShowsTimer =
             defaults.flag(.nightDimmingShowsTimer) ?? fallback.nightDimmingShowsTimer
         lidHold = defaults.flag(.lidHold) ?? fallback.lidHold
+        lidHoldOnPower = defaults.flag(.lidHoldOnPower) ?? fallback.lidHoldOnPower
     }
 
     func write(to defaults: UserDefaults) {
@@ -213,6 +215,7 @@ extension SettingsValues {
         defaults.store(nightDimmingLevel, .nightDimmingLevel)
         defaults.store(nightDimmingShowsTimer, .nightDimmingShowsTimer)
         defaults.store(lidHold, .lidHold)
+        defaults.store(lidHoldOnPower, .lidHoldOnPower)
     }
 
     private static func readMaxAwake(_ defaults: UserDefaults, fallback: TimeInterval?) -> TimeInterval? {

@@ -62,6 +62,9 @@ struct GeneralSettingsPane: View {
             }
 
             Divider()
+            AutomationRow()
+
+            Divider()
 
             SettingCheckboxGroup(title: "Sound") {
                 GroupedCheckbox(

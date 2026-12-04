@@ -21,6 +21,8 @@ public struct GenericPreset: Sendable, Equatable, Identifiable {
     public let summary: String
     public let folder: Folder
     public let processName: String?
+    public var pathFilter: String?
+    public var busyAbove: Double?
 
     /// The prompt for an open panel, or `nil` if the preset fills the path in.
     public var folderPrompt: String? {
@@ -41,7 +43,9 @@ public struct GenericPreset: Sendable, Equatable, Identifiable {
             displayName: displayName,
             watchedFolder: watched,
             processName: processName,
-            webhookIdentifier: id)
+            webhookIdentifier: id,
+            pathFilter: pathFilter,
+            busyAbove: busyAbove)
     }
 }
 
@@ -111,6 +115,27 @@ extension GenericPreset {
             displayName: "Pi",
             summary: "Watches ~/.pi/agent/sessions, where Pi keeps its session files.",
             folder: .home(".pi/agent/sessions"),
-            processName: "pi")
+            processName: "pi"),
+        // The path comes from issue #10, read off a real install: one .jsonl
+        // per chat under <project>/agent-transcripts/. The filter matters,
+        // because the same project folders hold terminal and MCP state that
+        // churns while the editor is merely open. No process name: the
+        // editor outlives the agent, and the agent CLI runs without it.
+        GenericPreset(
+            id: "cursor",
+            displayName: "Cursor",
+            summary: "Watches the agent transcripts Cursor keeps under ~/.cursor/projects.",
+            folder: .home(".cursor/projects"),
+            processName: nil,
+            pathFilter: "agent-transcripts"),
+        // A model server writes nothing while it generates, so this one is
+        // read by processor time: the server and its runners share the name.
+        GenericPreset(
+            id: "ollama",
+            displayName: "Ollama",
+            summary: "Holds while Ollama is generating, judged by how busy its processes are.",
+            folder: .home(".ollama"),
+            processName: "ollama",
+            busyAbove: 0.1)
     ]
 }

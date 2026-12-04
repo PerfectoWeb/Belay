@@ -97,24 +97,32 @@ enum ReleaseNotes {
     private static var written: [ReleaseNote] {
         [
             ReleaseNote(
-                version: "2.1.1",
+                version: "2.2.0",
                 items: [
                     .init(
-                        symbol: Mark.laptop,
-                        title: "Lid Hold works again after an update",
+                        symbol: Mark.code,
+                        title: "Control Belay from your scripts",
                         body: """
-                            Belay refreshes the lid helper's registration at every launch, so \
-                            keeping your Mac awake with the lid closed survives each update.
-                            """,
-                        directOnly: true),
+                            Use Shortcuts, belay:// links, or the belay command in Terminal to \
+                            keep your Mac awake for a set time. Belay returns to Auto when the \
+                            timer ends.
+                            """),
                     .init(
-                        symbol: Mark.nudge,
-                        title: "Nudge trusts a finished session",
+                        symbol: Mark.trace,
+                        title: "Cursor and Ollama",
                         body: """
-                            A session that has finished is no longer reported as gone quiet a \
-                            quarter of an hour later, whatever gets written to its transcript \
-                            afterwards.
-                            """)
+                            New presets in Settings keep your Mac awake while Cursor works or \
+                            Ollama generates a response with a local model.
+                            """),
+                    .init(
+                        symbol: Mark.laptop,
+                        title: "Keep your Mac reachable",
+                        body: """
+                            With Closed-lid hold enabled, your Mac can stay awake while \
+                            plugged in, so you can access it from another device. It can still \
+                            sleep if it gets too hot.
+                            """,
+                        directOnly: true)
                 ]
             )
         ]

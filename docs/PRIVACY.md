@@ -48,6 +48,11 @@ the site that was approved and when, in a list of the latest fifty that you can
 see in the module's settings. The rest of the window, your conversation
 included, is passed over and not kept.
 
+A tool you add to be watched by how busy it is, as the Ollama preset is, has
+the CPU time of its processes read every few seconds, found by the short
+command name you see in the tile. Nothing else about those processes is read
+and no reading is kept.
+
 The Nudge module, if you install it, reads which of your agent sessions are
 working, waiting or gone, and the workspace name of each, only to word its
 banners; none of it is stored or written to the log. To bring the right app

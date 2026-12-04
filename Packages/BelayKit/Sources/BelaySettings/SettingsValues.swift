@@ -62,6 +62,9 @@ struct SettingsValues: Equatable, Sendable {
     /// Hold through a closed lid. Off by default, direct builds only; the
     /// stored choice waits for the privileged helper that does the holding.
     var lidHold: Bool
+    /// With the lid hold: stay awake whenever the Mac is on power, agent or
+    /// not, so it can be reached from another device.
+    var lidHoldOnPower: Bool
 }
 
 extension SettingsValues {
@@ -109,6 +112,7 @@ extension SettingsValues {
         nightDimmingLevel = 0.20
         nightDimmingShowsTimer = true
         lidHold = false
+        lidHoldOnPower = false
     }
 
     var policy: AwakePolicy {
