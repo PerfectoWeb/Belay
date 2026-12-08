@@ -12,7 +12,7 @@ it once a day and finalises it a day later, so the pair is honest only as "as
 of the last build", which is what the page says.
 """
 
-DIRECT = 873
+DIRECT = 875
 APPSTORE = 318
 RELEASES = 22
 COMMITS = 515
