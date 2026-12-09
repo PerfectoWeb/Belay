@@ -77,7 +77,13 @@ targetTemplates:
     settings:
       base:
         PRODUCT_NAME: Belay
-        PRODUCT_BUNDLE_IDENTIFIER: com.perfectoweb.belay
+        # The suffix is empty everywhere except under scripts/test.sh. macOS
+        # points the login item at whichever copy of an identifier ran last, so
+        # a test host sharing the shipped identifier takes the login item away
+        # from the installed app, and the next boot starts a build whose
+        # signature the lid helper refuses.
+        PRODUCT_BUNDLE_IDENTIFIER: com.perfectoweb.belay$(BELAY_BUNDLE_SUFFIX)
+        BELAY_BUNDLE_SUFFIX: ""
         INFOPLIST_KEY_NSHumanReadableCopyright: ""
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         COMBINE_HIDPI_IMAGES: YES

@@ -33,12 +33,17 @@ if ! swift test --package-path Packages/BelayKit 2>&1 | tee "$MODULE_LOG"; then
     exit 1
 fi
 
+# Both test hosts are built under their own bundle identifier (project.yml,
+# BELAY_BUNDLE_SUFFIX). Under the shipped one, running this gate moved the
+# login item from the installed Belay to the test host in build/.
+TEST_HOST_SUFFIX=".testhost"
+
 echo "==> xcodebuild test (app target)"
 xcodegen generate --quiet
 APP_LOG="$(mktemp)"
 if ! xcodebuild -scheme Belay -destination 'platform=macOS' \
     -derivedDataPath build/DerivedData \
-    CODE_SIGN_IDENTITY="-" test 2>&1 | tee "$APP_LOG" | (xcbeautify 2>/dev/null || tail -30); then
+    CODE_SIGN_IDENTITY="-" BELAY_BUNDLE_SUFFIX="$TEST_HOST_SUFFIX" test 2>&1 | tee "$APP_LOG" | (xcbeautify 2>/dev/null || tail -30); then
     echo
     echo "--- app target failures ---"
     report_failures "$APP_LOG"
@@ -52,7 +57,7 @@ echo "==> xcodebuild test (sandboxed App Store build)"
 SANDBOX_LOG="$(mktemp)"
 if ! xcodebuild -scheme Belay-MAS -destination 'platform=macOS' \
     -derivedDataPath build/DerivedData-MAS \
-    CODE_SIGN_IDENTITY="-" test 2>&1 | tee "$SANDBOX_LOG" | (xcbeautify 2>/dev/null || tail -20); then
+    CODE_SIGN_IDENTITY="-" BELAY_BUNDLE_SUFFIX="$TEST_HOST_SUFFIX" test 2>&1 | tee "$SANDBOX_LOG" | (xcbeautify 2>/dev/null || tail -20); then
     echo
     echo "--- sandbox suite failures ---"
     report_failures "$SANDBOX_LOG"
@@ -78,7 +83,8 @@ swift-format lint --recursive --strict Sources Packages/BelayKit/Sources Package
 echo "==> scratch preferences"
 swept=0
 for folder in "$HOME/Library/Preferences" \
-    "$HOME/Library/Containers/com.perfectoweb.belay/Data/Library/Preferences"; do
+    "$HOME/Library/Containers/com.perfectoweb.belay/Data/Library/Preferences" \
+    "$HOME/Library/Containers/com.perfectoweb.belay$TEST_HOST_SUFFIX/Data/Library/Preferences"; do
     [ -d "$folder" ] || continue
     # Matched on shape, not on a list of prefixes. Every throwaway suite ends
     # in a UUID, five different prefixes have been used over the life of the

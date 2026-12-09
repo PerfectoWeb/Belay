@@ -73,6 +73,14 @@ Nearly all of the suite lives in `Packages/BelayKit/Tests` and runs under
 `swift test`. Running only one of the two commands and calling it green is the
 mistake this section exists to prevent. See `PROJECT_STATE.md (git history)` D2.
 
+The gate builds both test hosts as `com.perfectoweb.belay.testhost`, through the
+`BELAY_BUNDLE_SUFFIX` build setting in `project.yml`. macOS points the login item
+at whichever copy of a bundle identifier ran last, so a test host under the
+shipped identifier takes the login item away from the installed Belay, and the
+next boot starts an ad-hoc build that the lid helper refuses to talk to. Running
+the tests from Xcode, or launching `build/Belay.app`, still uses the shipped
+identifier: launch the installed app once afterwards to hand the login item back.
+
 `BelayIntegrationTests` is the exception to the one-target-per-module rule: it
 spans provider to bus to coordinator to a mock power backend, because no
 single-module test target can import all four and the hold/release timeline is
