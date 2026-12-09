@@ -15,7 +15,7 @@ of the last build", which is what the page says.
 DIRECT = 878
 APPSTORE = 318
 RELEASES = 22
-COMMITS = 515
+COMMITS = 516
 STARS = 43
 FIRST_COMMIT = "2026-08-11"
 DIRECT_UPDATED = "2026-12-09"
