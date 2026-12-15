@@ -12,11 +12,11 @@ it once a day and finalises it a day later, so the pair is honest only as "as
 of the last build", which is what the page says.
 """
 
-DIRECT = 889
+DIRECT = 890
 APPSTORE = 321
 RELEASES = 22
 COMMITS = 516
 STARS = 43
 FIRST_COMMIT = "2026-08-11"
-DIRECT_UPDATED = "2026-12-14"
+DIRECT_UPDATED = "2026-12-15"
 APPSTORE_UPDATED = "2026-12-14"
