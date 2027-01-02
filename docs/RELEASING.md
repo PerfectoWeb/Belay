@@ -263,6 +263,26 @@ scripts/publish-appcast.sh --publish
 Run it after the release is on GitHub, not before: it downloads the published
 assets and signs those exact bytes.
 
+#### The update signing key
+
+The appcast is signed with an EdDSA key. Its public half is `SUPublicEDKey` in
+`project.yml`; the private half is the file `_local/secrets/sparkle_private_key`
+(outside git, mode 600), which `scripts/sign-update.sh` hands to
+`generate_appcast`. Keep a second copy of that file off this machine.
+
+Sparkle accepts an update when either the EdDSA signature matches the key in
+the installed app, or the new app carries the same Developer ID signature as
+the installed one and the archive is signed with the key the new app ships.
+That second rule is what makes a lost key survivable, and it sets one limit:
+**never change the EdDSA key and the Developer ID team in the same release.**
+The rule applies to full disk images checked after mounting, which is what
+Belay ships: no delta updates, no `SUVerifyUpdateBeforeExtraction`.
+
+Until 2.2.0 the key existed only in the maintainer's login Keychain. That
+Keychain became unreadable after a system reinstall, so 2.2.1 ships a new key.
+Installs older than 2.2.1 take the update on the strength of the unchanged
+Developer ID signature; from 2.2.1 on, the new key is the one checked.
+
 ### 2. Write the CHANGELOG section
 
 `CHANGELOG.md` follows Keep a Changelog. The release job extracts the notes by
@@ -403,7 +423,7 @@ the machine-checkable half: `ci.yml` builds `Belay-MAS` and runs
 
 **No appcast.** Sparkle is not in the build (B3). When it is,
 `scripts/sign-update.sh` still runs on the maintainer's machine, because the
-EdDSA private key lives in their login Keychain by design. Copying it into a
+EdDSA private key stays on it, outside git. Copying it into a
 repository secret would defeat the point of signing updates.
 
 **No proof the app works.** `docs/QA-CHECKLIST.md` is that, and it is done by

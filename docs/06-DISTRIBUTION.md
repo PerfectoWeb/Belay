@@ -128,7 +128,8 @@ flag. Design for this from the start so it's a one-line change, not a refactor.
 
 - Sparkle 2 via SPM, `SUFeedURL` pointing at an appcast hosted on GitHub Pages
   or the releases bucket, **HTTPS only**.
-- EdDSA signing. The private key goes in the user's Keychain, never in the repo.
+- EdDSA signing. The private key is a file outside git
+  (`_local/secrets/sparkle_private_key`), never in the repo.
   Add `scripts/sign-update.sh` wrapping `generate_appcast`.
 - Default to **check** automatically, **do not install** automatically. Users of
   a system utility deserve to choose when it restarts.

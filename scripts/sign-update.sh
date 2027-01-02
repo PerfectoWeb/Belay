@@ -5,11 +5,13 @@
 # the releases first and puts the result on the site afterwards. This half is the
 # signing, and it is separate because signing is the step that needs the key.
 #
-# The private key lives in the login Keychain and nowhere else. generate_appcast
-# looks it up itself — it is never passed on the command line, never written to
-# a file, and never read by this script, so it cannot end up in the repo, in
-# shell history, or in a CI log. Create it once with Sparkle's `generate_keys`,
-# back up the printed private key somewhere offline, and delete the backup file.
+# The private key is a file outside git: _local/secrets/sparkle_private_key,
+# mode 600, with an offline copy kept by the owner. generate_appcast reads the
+# file itself, so the key is never on a command line, in shell history or in a
+# CI log. A key that exists only in one login Keychain is lost with that
+# Keychain, and an app whose key is lost can only be rescued by its Developer
+# ID signature (docs/RELEASING.md, "The update signing key"). Without the file
+# the Keychain item made by Sparkle's `generate_keys` is used instead.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -44,6 +46,8 @@ Environment:
   BELAY_DOWNLOAD_PREFIX  URL the DMGs are served from. Required; the placeholder
                          is rejected.
   BELAY_RELEASES_DIR     default: dist/releases
+  BELAY_SPARKLE_KEY_FILE the EdDSA private key file.
+                         default: _local/secrets/sparkle_private_key
   SPARKLE_BIN            directory holding generate_appcast, if it is not on
                          PATH (the Sparkle distribution's bin/).
 
@@ -86,11 +90,16 @@ for candidate in "$RELEASES"/*.dmg "$RELEASES"/*.zip; do
 done
 [ "$have_any" = 1 ] || die "$RELEASES contains no .dmg or .zip to sign"
 
-# generate_appcast reads the key from the Keychain under this service name. A
-# clear failure here beats an appcast full of unsigned entries, which Sparkle
+# A clear failure here beats an appcast full of unsigned entries, which Sparkle
 # clients silently refuse.
-security find-generic-password -s 'https://sparkle-project.org' >/dev/null 2>&1 \
-    || die "no Sparkle EdDSA private key in the login Keychain. Run Sparkle's generate_keys once, on the release machine only."
+KEY_FILE="${BELAY_SPARKLE_KEY_FILE:-$ROOT/_local/secrets/sparkle_private_key}"
+KEY_ARGS=()
+if [ -f "$KEY_FILE" ]; then
+    KEY_ARGS=(--ed-key-file "$KEY_FILE")
+else
+    security find-generic-password -s 'https://sparkle-project.org' >/dev/null 2>&1 \
+        || die "no Sparkle EdDSA private key: neither $KEY_FILE nor a login Keychain item."
+fi
 
 echo "==> generate_appcast $RELEASES"
 # No deltas. generate_appcast makes them by default and names them
@@ -99,6 +108,7 @@ echo "==> generate_appcast $RELEASES"
 # the first time two key-carrying releases exist. A delta saves a couple of
 # megabytes on a four-megabyte app; being able to publish at all is worth more.
 "$GENERATE_APPCAST" \
+    ${KEY_ARGS[@]+"${KEY_ARGS[@]}"} \
     --download-url-prefix "$DOWNLOAD_PREFIX" \
     --maximum-versions 5 \
     --maximum-deltas 0 \
@@ -119,12 +129,12 @@ signatures=$(grep -c 'sparkle:edSignature=' "$APPCAST" || true)
 if [ "$enclosures" != "$signatures" ]; then
     # Delete it. generate_appcast does not fail when it cannot read the key: it
     # prints a warning, writes an unsigned appcast and exits 0. Observed on
-    # 2026-08-17, when the Keychain prompt was refused and two unsigned entries
+    # 2026-08-17, when a Keychain prompt was refused and two unsigned entries
     # were written. Leaving that file on disk means the next run, or a person in
     # a hurry, has something that looks finished and would be refused by every
     # client it reached.
     rm -f "$APPCAST"
-    die "$enclosures enclosures but $signatures signatures. The appcast was deleted. Answer the Keychain prompt with Always Allow and run again."
+    die "$enclosures enclosures but $signatures signatures. The appcast was deleted. Check the key file, or answer the Keychain prompt with Always Allow, and run again."
 fi
 
 # --- put each enclosure under its own tag -------------------------------------

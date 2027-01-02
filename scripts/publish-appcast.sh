@@ -4,18 +4,17 @@
 #   scripts/publish-appcast.sh            # build it, show it, publish nothing
 #   scripts/publish-appcast.sh --publish  # and push it to gh-pages
 #
-# Four steps, and only the second one needs a human:
+# Four steps:
 #
 #   1. download every published .dmg from GitHub releases
-#   2. sign them and write appcast.xml   <-- macOS asks for the Keychain here
+#   2. sign them and write appcast.xml
 #   3. point each enclosure at its own release tag
 #   4. commit appcast.xml to gh-pages, beside index.html
 #
-# **The Keychain prompt.** The EdDSA private key lives in the login Keychain and
-# `generate_appcast` reads it directly, so the first run puts a dialog on screen
-# asking whether it may. Answer "Always Allow" and no later run will ask again.
-# There is no way around this and there should not be: a key a script can read
-# unattended is a key a script can leak.
+# **The key.** Step 2 signs with the EdDSA private key in
+# _local/secrets/sparkle_private_key (scripts/sign-update.sh). Where that file
+# is absent the key is read from the login Keychain, and the first run puts a
+# dialog on screen asking whether it may: answer "Always Allow".
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -115,7 +114,6 @@ export SPARKLE_BIN
 
 echo
 echo "==> sign and build the appcast"
-echo "    macOS will ask for the Keychain. Answer Always Allow."
 "$SCRIPT_DIR/sign-update.sh" "$RELEASES"
 
 APPCAST="$RELEASES/appcast.xml"
