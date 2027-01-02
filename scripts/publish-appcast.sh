@@ -53,16 +53,18 @@ for tag in $tags; do
     # Retried, because one flaky download should not throw away twenty good
     # ones. GitHub hands out a TLS timeout often enough that a single attempt
     # turned a release into a coin toss.
+    #
+    # The public asset URL with a time limit, not `gh release download`: that
+    # one has no timeout, and a transfer that stalls holds the whole run.
+    want="$RELEASES/Belay-${tag#v}.dmg"
+    url="https://github.com/PerfectoWeb/Belay/releases/download/$tag/Belay-${tag#v}.dmg"
     attempt=1
-    until gh release download "$tag" -R PerfectoWeb/Belay -D "$RELEASES" \
-        --pattern "Belay-*.dmg" --clobber >/dev/null 2>&1; do
-        [ "$attempt" -ge 4 ] && die "could not download the assets of $tag"
+    until curl -fsSL --max-time 120 -o "$want.part" "$url" && mv -f "$want.part" "$want"; do
+        rm -f "$want.part"
+        [ "$attempt" -ge 4 ] && die "could not download Belay-${tag#v}.dmg of $tag"
         sleep $((attempt * 3))
         attempt=$((attempt + 1))
     done
-
-    want="$RELEASES/Belay-${tag#v}.dmg"
-    [ -f "$want" ] || die "$tag published no Belay-${tag#v}.dmg"
 done
 rm -f "$RELEASES/Belay.dmg"
 
@@ -72,6 +74,13 @@ rm -f "$RELEASES/Belay.dmg"
 # the key existed, so generate_appcast writes them unsigned and the signature
 # gate then refuses the whole appcast. Without this the first real publish would
 # be blocked by two releases nobody can update from anyway.
+#
+# The same goes for a release built with an earlier signing key (2.2.0 and
+# older): generate_appcast will not sign an app whose key is not the one it
+# holds, and the entry is not needed. An install of any age is offered the
+# newest version, and takes it on its Developer ID signature.
+CURRENT_KEY="$(awk '/^[[:space:]]*SUPublicEDKey:/ { print $2; exit }' "$ROOT/project.yml")"
+[ -n "$CURRENT_KEY" ] || die "no SUPublicEDKey in project.yml"
 for dmg in "$RELEASES"/*.dmg; do
     [ -f "$dmg" ] || continue
     mount="$(mktemp -d)"
@@ -82,6 +91,9 @@ for dmg in "$RELEASES"/*.dmg; do
     rmdir "$mount" 2>/dev/null || true
     if [ -z "$key" ]; then
         echo "  skipping $(basename "$dmg"): no SUPublicEDKey, so it cannot be updated from"
+        rm -f "$dmg"
+    elif [ "$key" != "$CURRENT_KEY" ]; then
+        echo "  skipping $(basename "$dmg"): built with an earlier signing key"
         rm -f "$dmg"
     fi
 done
