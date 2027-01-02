@@ -3,12 +3,12 @@
     <channel>
         <title>Belay</title>
         <item>
-            <title>2.2.0</title>
-            <pubDate>Fri, 04 Dec 2026 15:47:59 +0300</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+            <title>2.2.1</title>
+            <pubDate>Sat, 02 Jan 2027 15:22:33 +0300</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!-- What Sparkle shows for 2.2.0. generate_appcast embeds any
+            <description><![CDATA[<!-- What Sparkle shows for 2.2.1. generate_appcast embeds any
      Belay-<version>.html beside the matching DMG, and publish-appcast.sh
      copies it there. One file per version, English only: Sparkle does not
      negotiate locale, and plain English is better than half-localised notes. -->
@@ -21,162 +21,15 @@
     body { color: #ddd; }
   }
 </style>
-<h2>Belay 2.2.0</h2>
+<h2>Belay 2.2.1</h2>
 <ul>
-  <li><b>Automation.</b> Use Shortcuts, belay:// links, or the belay command
-      in Terminal to keep your Mac awake for a set time. Belay returns to
-      Auto when the timer ends.</li>
-  <li><b>Cursor and Ollama presets.</b> Keep your Mac awake while Cursor
-      works or Ollama generates a response with a local model. Enable
-      either preset in Settings.</li>
-  <li><b>Keep your Mac reachable.</b> With Closed-lid hold enabled, your Mac
-      can stay awake while plugged in, so you can access it from another
-      device. It can still sleep if it gets too hot.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v2.2.0/Belay-2.2.0.dmg" length="8191885" type="application/octet-stream" sparkle:edSignature="DFCLHYs4s5ZlKeX7hXhQ+RSadn5Fai1RS/iVmVBJbpc8bwqRCe358eOtk0A3iIPhcVdIFVDQp0sALPLDxDkbBg=="/>
-        </item>
-        <item>
-            <title>2.1.1</title>
-            <pubDate>Fri, 04 Dec 2026 15:48:02 +0300</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!-- What Sparkle shows for 2.1.1. generate_appcast embeds any
-     Belay-<version>.html beside the matching DMG, and publish-appcast.sh
-     copies it there. One file per version, English only: Sparkle does not
-     negotiate locale, and plain English is better than half-localised notes. -->
-<style>
-  body { font: 13px -apple-system, sans-serif; color: #333; margin: 12px 16px; }
-  h2 { font-size: 14px; margin: 0 0 8px; }
-  ul { padding-left: 20px; margin: 6px 0; }
-  li { margin-bottom: 6px; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #ddd; }
-  }
-</style>
-<h2>Belay 2.1.1</h2>
-<ul>
-  <li><b>Lid Hold works again after an update.</b> The system kept a stale
-      record of Belay's lid helper after the 2.1.0 update and refused every
-      request to it, so holding through a closed lid silently did nothing.
-      Belay now refreshes the registration at every launch and again if the
-      helper stops answering.</li>
-  <li><b>Nudge no longer reports a finished session as gone quiet.</b> A
-      /compact after a Stop, a parked session's trailing writes, a session
-      that stopped and expired in the same moment, and a Stop with
-      background tasks past its budget all used to sound as a session that
-      went quiet.</li>
+  <li><b>A fix for the App Store build.</b> Presets under Other tools could
+      not get access to their folders there, and Fix asked for the wrong
+      folder. This build was not affected; it moves to 2.2.1 to keep both
+      builds on one version.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v2.1.1/Belay-2.1.1.dmg" length="8133618" type="application/octet-stream" sparkle:edSignature="whbJdF0p9tTtQCgxWRrh3VoGLBSAywZd27ji98HAa5V9nvPJEhBqvY5IKDj+oLJj56wmDO0+TMM0V9GUexQBCw=="/>
-        </item>
-        <item>
-            <title>2.1.0</title>
-            <pubDate>Fri, 04 Dec 2026 15:48:04 +0300</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!-- What Sparkle shows for 2.1.0. generate_appcast embeds any
-     Belay-<version>.html beside the matching DMG, and publish-appcast.sh
-     copies it there. One file per version, English only: Sparkle does not
-     negotiate locale, and plain English is better than half-localised notes. -->
-<style>
-  body { font: 13px -apple-system, sans-serif; color: #333; margin: 12px 16px; }
-  h2 { font-size: 14px; margin: 0 0 8px; }
-  ul { padding-left: 20px; margin: 6px 0; }
-  li { margin-bottom: 6px; }
-  p.quiet { color: #777; margin: 8px 0 0; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #ddd; } p.quiet { color: #999; }
-  }
-</style>
-<h2>Belay 2.1.0</h2>
-<ul>
-  <li><b>Auto Allow in Codex.</b> Clicks "Allow once" in the ChatGPT desktop
-      app too, using the same rules for local sites. Works when Codex is
-      enabled in Settings › Agents.</li>
-  <li><b>Nudge</b>, a new module. Plays a sound when an agent finishes,
-      needs you, or goes quiet, and reminds you if it's still waiting.
-      Click a notification to bring its app to the front.</li>
-  <li><b>Orphan Watch</b>, a new module. Shows processes left running after
-      a session ends and high CPU use while an agent is idle. End asks a
-      process to quit after you confirm. Never reads command lines or file contents.</li>
-  <li>Auto Allow returns you to your previous app after checking a background
-      session, unless you've started using your Mac.</li>
-  <li>With Precise Detection on, Auto Allow no longer opens background Claude
-      sessions unnecessarily after a turn ends.</li>
-  <li>Precise Detection works with ChatGPT 26.928's bundled Codex again.
-      If setup failed after that ChatGPT update, turn Codex off and on in
-      Settings › Agents after updating Belay.</li>
-  <li>Modules are easier to scan, with distinct colors, shorter summaries,
-      and icons that animate on hover.</li>
-  <li>Auto Allow no longer mistakes embedded web pages in Claude or Codex
-      for permission requests.</li>
-</ul>
-<p class="quiet">Auto Allow requires Accessibility access.</p>
-]]></description>
-            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v2.1.0/Belay-2.1.0.dmg" length="8132917" type="application/octet-stream" sparkle:edSignature="hZR5FkERDttsQ4zVWlyLKbMLcPQysu0Le6WtJsYRVLkwOeu3zXn6UtleoJPyrKR4vUyAb+K5uI6lrr9kxPxACQ=="/>
-        </item>
-        <item>
-            <title>2.0.0</title>
-            <pubDate>Fri, 04 Dec 2026 15:48:06 +0300</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!-- What Sparkle shows for 2.0.0. generate_appcast embeds any
-     Belay-<version>.html beside the matching DMG, and publish-appcast.sh
-     copies it there. One file per version, English only: Sparkle does not
-     negotiate locale, and plain English is better than half-localised notes. -->
-<style>
-  body { font: 13px -apple-system, sans-serif; color: #333; margin: 12px 16px; }
-  h2 { font-size: 14px; margin: 0 0 8px; }
-  ul { padding-left: 20px; margin: 6px 0; }
-  li { margin-bottom: 6px; }
-  p.quiet { color: #777; margin: 8px 0 0; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #ddd; } p.quiet { color: #999; }
-  }
-</style>
-<h2>Belay 2.0.0</h2>
-<ul>
-  <li><b>Modules.</b> Optional tools in Settings. Each stays off until you
-      install it. No downloads needed.</li>
-  <li><b>Screenshot Cleaner.</b> Automatically moves older screenshots to
-      the Trash. You choose how long to keep them.</li>
-  <li><b>Warm Microphone.</b> Keeps the microphone active so dictation catches
-      your first word. No audio is recorded, stored, or sent.</li>
-  <li><b>Auto Allow.</b> Clicks "Allow once" in Claude to approve requests for local sites.
-      Turns off automatically after the time you set.</li>
-</ul>
-<p class="quiet">Auto Allow requires Accessibility access. macOS asks for
-microphone access when you first turn on Warm Microphone.</p>
-]]></description>
-            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v2.0.0/Belay-2.0.0.dmg" length="7726202" type="application/octet-stream" sparkle:edSignature="8sZpcvIgkYnf6/R8EULfhhS/9W0wLUBxYkDaO6zyZN2RfWsyxUX84inTdy4vOeF2M/0BRzC3twcaL2dE7i5DAQ=="/>
-        </item>
-        <item>
-            <title>1.8.1</title>
-            <pubDate>Fri, 04 Dec 2026 15:48:08 +0300</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!-- What Sparkle shows for 1.8.1. generate_appcast embeds any
-     Belay-<version>.html beside the matching DMG, and publish-appcast.sh
-     copies it there. One file per version, English only: Sparkle does not
-     negotiate locale, and plain English is better than half-localised notes. -->
-<style>
-  body { font: 13px -apple-system, sans-serif; color: #333; margin: 12px 16px; }
-  h2 { font-size: 14px; margin: 0 0 8px; }
-  ul { padding-left: 20px; margin: 6px 0; }
-  li { margin-bottom: 6px; }
-  @media (prefers-color-scheme: dark) { body { color: #ddd; } }
-</style>
-<h2>Belay 1.8.1</h2>
-<ul>
-  <li><b>Night dimming stops flickering.</b> Belay now waits 30 seconds after
-      another app releases the display before dimming it, so videos and other
-      apps that renew their hold no longer make the screen blink.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v1.8.1/Belay-1.8.1.dmg" length="7394665" type="application/octet-stream" sparkle:edSignature="MgW0YgTgZKt06aUi4vz84yKdSmqwxAdztT5h7dqbLtEmJWtYm9nAGz0bIe52TVWLHKSl2q+aYopownvHd1kZDw=="/>
+            <enclosure url="https://github.com/PerfectoWeb/Belay/releases/download/v2.2.1/Belay-2.2.1.dmg" length="8336571" type="application/octet-stream" sparkle:edSignature="pF309Yhk+TfDyahKn45wlgxqcFqn/lV6lmbyjtqj9LJaNWmAnWSflqjRHVBpwpmyAZGArUPrPhPzMAwa+IYsAw=="/>
         </item>
     </channel>
 </rss>
