@@ -2,6 +2,7 @@ import AppKit
 import BelayCore
 import BelayProviders
 import BelaySettings
+import BelaySupport
 import Foundation
 
 /// The built-in agents' switches: what starts on, and what a toggle does.
@@ -76,6 +77,9 @@ extension BelayController {
     func requestProviderAccess(_ provider: ProviderID) {
         let granted: Bool
         switch provider {
+        case .generic:
+            requestGenericAccess()
+            return
         case .codex: granted = CodexAccess.request()
         case .cline: granted = ClineAccess.request()
         case .copilot: granted = CopilotAccess.request()
@@ -97,7 +101,7 @@ extension BelayController {
     func addProviderRoot(_ id: ProviderID) {
         let name = state.providers.first { $0.id == id }?.descriptor.displayName ?? ""
         let picked = ClaudeFolderPanel.run(
-            startingAt: FileManager.default.homeDirectoryForCurrentUser,
+            startingAt: UserHome.real,
             message: String(localized: "Choose another folder \(name) keeps its sessions in."),
             prompt: String(localized: "Watch Folder"))
         guard let picked else { return }

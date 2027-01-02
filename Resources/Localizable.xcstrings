@@ -3229,6 +3229,52 @@
         }
       }
     },
+    "Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Hinzufügen eines Werkzeugs unter „Weitere Werkzeuge“ öffnet sich die Ordnerauswahl jetzt im Ordner dieses Werkzeugs, und „Beheben“ fragt nach dem richtigen Ordner. Wenn du in 2.2.0 eine Voreinstellung hinzugefügt hast, klicke im Belay-Panel auf „Beheben“."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al añadir una herramienta en «Otras herramientas», el selector se abre ahora en la carpeta de esa herramienta, y «Corregir» pide la carpeta correcta. Si añadiste un ajuste predefinido en la versión 2.2.0, pulsa «Corregir» en el panel de Belay."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lorsque vous ajoutez un outil dans « Autres outils », le sélecteur s’ouvre désormais sur le dossier de cet outil, et « Corriger » demande le bon dossier. Si vous avez ajouté un préréglage dans la version 2.2.0, cliquez sur « Corriger » dans le panneau Belay."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando aggiungi uno strumento in «Altri strumenti», il selettore ora si apre sulla cartella di quello strumento, e «Risolvi» chiede la cartella giusta. Se hai aggiunto un preset nella versione 2.2.0, premi «Risolvi» nel pannello di Belay."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "При добавлении инструмента в разделе «Другие агенты» окно выбора теперь открывается на папке этого инструмента, а «Исправить» запрашивает нужную папку. Если вы добавили пресет в версии 2.2.0, нажмите «Исправить» в панели Belay."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“其他工具”中添加工具时，文件夹选择面板现在会直接打开该工具的文件夹，“修复”也会请求正确的文件夹。如果你在 2.2.0 中添加过预设，请在 Belay 面板中点按“修复”。"
+          }
+        }
+      }
+    },
     "Agent": {
       "localizations": {
         "de": {
@@ -8637,52 +8683,6 @@
         }
       }
     },
-    "Control Belay from your scripts": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Steuere Belay per Skript"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Control Belay from your scripts"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Controla Belay desde tus scripts"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Contrôlez Belay depuis vos scripts"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Controlla Belay dai tuoi script"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Управляйте Belay из скриптов"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用脚本控制 Belay"
-          }
-        }
-      }
-    },
     "Copied": {
       "extractionState": "manual",
       "localizations": {
@@ -9052,52 +9052,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法连接更新服务。"
-          }
-        }
-      }
-    },
-    "Cursor and Ollama": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor und Ollama"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor and Ollama"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor y Ollama"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor et Ollama"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor e Ollama"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor и Ollama"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cursor 和 Ollama"
           }
         }
       }
@@ -12075,52 +12029,6 @@
         }
       }
     },
-    "Keep your Mac reachable": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dein Mac bleibt erreichbar"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep your Mac reachable"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mantén tu Mac accesible"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gardez votre Mac accessible"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mantieni il Mac raggiungibile"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохраните доступ к Mac"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "接通电源时保持可访问"
-          }
-        }
-      }
-    },
     "Keeping %@ ready": {
       "localizations": {
         "de": {
@@ -14021,52 +13929,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "v%@ 新增"
-          }
-        }
-      }
-    },
-    "New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neue Voreinstellungen halten deinen Mac wach, während Cursor arbeitet oder ein lokales Modell in Ollama eine Antwort erzeugt. Du findest sie in den Einstellungen."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Los nuevos ajustes predefinidos en Ajustes mantienen tu Mac despierto mientras Cursor trabaja o un modelo local en Ollama genera una respuesta."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les nouveaux préréglages dans les Réglages gardent votre Mac éveillé pendant que Cursor travaille ou qu’un modèle local dans Ollama génère une réponse."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "I nuovi preset nelle Impostazioni tengono sveglio il Mac mentre Cursor lavora o un modello locale in Ollama genera una risposta."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Новые пресеты в Настройках не дают Mac уснуть, пока Cursor работает или локальная модель в Ollama генерирует ответ."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "设置中新增 Cursor 和 Ollama 预设，让 Mac 在 Cursor 工作或 Ollama 中的本地模型生成回答时保持唤醒。"
           }
         }
       }
@@ -16953,6 +16815,52 @@
           "stringUnit": {
             "state": "translated",
             "value": "精确 · 最近活动于 %@ 前"
+          }
+        }
+      }
+    },
+    "Presets work in the App Store build": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voreinstellungen funktionieren im App-Store-Build"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presets work in the App Store build"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los ajustes predefinidos funcionan en la versión del App Store"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les préréglages fonctionnent dans la version App Store"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I preset funzionano nella versione App Store"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресеты работают в сборке из App Store"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预设现在可在 App Store 版本中使用"
           }
         }
       }
@@ -22220,52 +22128,6 @@
         }
       }
     },
-    "Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nutze Kurzbefehle, belay://-Links oder den Befehl belay im Terminal, um deinen Mac für eine bestimmte Zeit wach zu halten. Nach Ablauf des Timers wechselt Belay zurück zu Automatik."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa Atajos, enlaces belay:// o el comando belay en Terminal para mantener tu Mac despierto durante el tiempo que elijas. Cuando termina el temporizador, Belay vuelve a Auto."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utilisez Raccourcis, les liens belay:// ou la commande belay dans Terminal pour garder votre Mac éveillé pendant la durée choisie. À la fin du minuteur, Belay revient en mode Auto."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa Comandi Rapidi, i link belay:// o il comando belay in Terminale per tenere sveglio il Mac per il tempo che scegli. Allo scadere del timer, Belay torna su Auto."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Используйте «Команды», ссылки belay:// или команду belay в Терминале, чтобы Mac не засыпал заданное время. По окончании таймера Belay возвращается в режим «Авто»."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "通过快捷指令、belay:// 链接或终端中的 belay 命令，让 Mac 在指定时间内保持唤醒。计时结束后，Belay 会恢复为“自动”模式。"
-          }
-        }
-      }
-    },
     "Version %@ (%@)": {
       "extractionState": "manual",
       "localizations": {
@@ -23475,52 +23337,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "在您离开期间"
-          }
-        }
-      }
-    },
-    "With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mit „Arbeiten bei geschlossenem Deckel“ kann dein Mac am Netzteil wach bleiben, damit du von einem anderen Gerät darauf zugreifen kannst. Wird er zu heiß, kann er weiterhin in den Ruhezustand wechseln."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Con «Trabajo con la tapa cerrada» activado, tu Mac puede seguir despierto mientras esté enchufado para que accedas a él desde otro dispositivo. Si se calienta demasiado, puede entrar en reposo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avec « Travail capot fermé » activé, votre Mac peut rester éveillé tant qu’il est branché, pour vous permettre d’y accéder depuis un autre appareil. Il peut toujours se mettre en veille s’il chauffe trop."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Con «Lavoro a coperchio chiuso» attivo, il Mac può restare sveglio mentre è collegato all’alimentazione, così puoi accedervi da un altro dispositivo. Può comunque andare in stop se si scalda troppo."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "При включённой работе с закрытой крышкой Mac может не спать, пока подключён к питанию, чтобы вы могли подключиться к нему с другого устройства. При перегреве переход в сон по-прежнему возможен."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "开启合盖工作后，Mac 可在接通电源时保持唤醒，方便你从其他设备访问。温度过高时，仍可进入睡眠。"
           }
         }
       }

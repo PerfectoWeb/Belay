@@ -1,3 +1,4 @@
+import BelayProviders
 import BelaySupport
 import CoreGraphics
 import IOKit
@@ -180,6 +181,31 @@ private func readClamshell() -> Bool? {
             root, "AppleClamshellState" as CFString, kCFAllocatorDefault, 0)
     else { return nil }
     return value.takeRetainedValue() as? Bool
+}
+
+/// Presets under "Other tools", where the two homes part ways. 2.2.0 shipped
+/// with every fixed-path preset pointing into the container: added, shown, and
+/// never able to see anything (issue 11).
+final class SandboxPresetTests: XCTestCase {
+    func testAPresetExpectsItsFolderOutsideTheContainer() throws {
+        for preset in GenericPreset.all {
+            guard let folder = preset.expectedFolder() else { continue }
+            XCTAssertFalse(
+                folder.path.contains("/Containers/"),
+                "\(preset.id) points into the container: \(folder.path)")
+            XCTAssertEqual(preset.target().watchedFolder, folder)
+        }
+    }
+
+    func testATargetStoredInTheContainerMovesToTheRealHome() throws {
+        let stored = GenericTarget(
+            displayName: "OpenCode",
+            watchedFolder: FileManager.default.homeDirectoryForCurrentUser
+                .appendingPathComponent(".local/share/opencode", isDirectory: true))
+        let moved = try XCTUnwrap(stored.movedOutOfContainer().watchedFolder)
+        XCTAssertEqual(
+            moved.path, UserHome.real.appendingPathComponent(".local/share/opencode").path)
+    }
 }
 
 /// The lid reading, exercised where it actually matters.

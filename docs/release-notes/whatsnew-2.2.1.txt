@@ -1,0 +1,47 @@
+What's New – Belay 2.2.1
+
+The card's text, every language in one place. '# ' starts an item's title, the paragraph under it is the body. Items must stay in the same order in every language. Edit freely, save, then ask for a rebuild: this file gets synced into the code and the string catalogue, and the card shows it.
+
+Shown in both builds. The fix itself concerns the App Store build only.
+
+=== en ===
+
+# Presets work in the App Store build
+
+Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.
+
+=== ru ===
+
+# Пресеты работают в сборке из App Store
+
+При добавлении инструмента в разделе «Другие агенты» окно выбора теперь открывается на папке этого инструмента, а «Исправить» запрашивает нужную папку. Если вы добавили пресет в версии 2.2.0, нажмите «Исправить» в панели Belay.
+
+=== de ===
+
+# Voreinstellungen funktionieren im App-Store-Build
+
+Beim Hinzufügen eines Werkzeugs unter „Weitere Werkzeuge“ öffnet sich die Ordnerauswahl jetzt im Ordner dieses Werkzeugs, und „Beheben“ fragt nach dem richtigen Ordner. Wenn du in 2.2.0 eine Voreinstellung hinzugefügt hast, klicke im Belay-Panel auf „Beheben“.
+
+=== es ===
+
+# Los ajustes predefinidos funcionan en la versión del App Store
+
+Al añadir una herramienta en «Otras herramientas», el selector se abre ahora en la carpeta de esa herramienta, y «Corregir» pide la carpeta correcta. Si añadiste un ajuste predefinido en la versión 2.2.0, pulsa «Corregir» en el panel de Belay.
+
+=== fr ===
+
+# Les préréglages fonctionnent dans la version App Store
+
+Lorsque vous ajoutez un outil dans « Autres outils », le sélecteur s’ouvre désormais sur le dossier de cet outil, et « Corriger » demande le bon dossier. Si vous avez ajouté un préréglage dans la version 2.2.0, cliquez sur « Corriger » dans le panneau Belay.
+
+=== it ===
+
+# I preset funzionano nella versione App Store
+
+Quando aggiungi uno strumento in «Altri strumenti», il selettore ora si apre sulla cartella di quello strumento, e «Risolvi» chiede la cartella giusta. Se hai aggiunto un preset nella versione 2.2.0, premi «Risolvi» nel pannello di Belay.
+
+=== zh-Hans ===
+
+# 预设现在可在 App Store 版本中使用
+
+在“其他工具”中添加工具时，文件夹选择面板现在会直接打开该工具的文件夹，“修复”也会请求正确的文件夹。如果你在 2.2.0 中添加过预设，请在 Belay 面板中点按“修复”。

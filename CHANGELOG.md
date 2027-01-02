@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.1] - 2027-01-02
+
+### Fixed
+
+- App Store build: a preset with a known folder (Gemini CLI, OpenCode, Cline,
+  Pi, Cursor, Ollama) was added pointing into the app's sandbox container and
+  without a folder grant, so it could never see anything. Adding one now opens
+  the folder panel on the tool's folder in your home, and that choice is the
+  grant. A preset added by 2.2.0 is moved to the right path at launch
+  ([#11](https://github.com/PerfectoWeb/Belay/issues/11)).
+- App Store build: "Fix" on a tool under Other tools asked for the Claude Code
+  folder, and a folder chosen there was stored as Claude Code's. It now asks
+  for that tool's own folder.
+
 ## [2.2.0] - 2026-12-04
 
 ### Added

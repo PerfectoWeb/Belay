@@ -1,3 +1,4 @@
+import BelaySupport
 import Foundation
 
 /// A pre-filled `GenericTarget`, shipped as data.
@@ -30,15 +31,19 @@ public struct GenericPreset: Sendable, Equatable, Identifiable {
         return prompt
     }
 
+    /// Where this preset's tool keeps its files, or `nil` if only the user
+    /// knows. The account's home, not Foundation's: inside the sandbox that one
+    /// is the container, where no tool has ever written anything.
+    public func expectedFolder(home: URL = UserHome.real) -> URL? {
+        guard case .home(let relative) = folder else { return nil }
+        return home.appendingPathComponent(relative, isDirectory: true)
+    }
+
     public func target(
-        home: URL = FileManager.default.homeDirectoryForCurrentUser,
+        home: URL = UserHome.real,
         folder pickedFolder: URL? = nil
     ) -> GenericTarget {
-        let watched: URL? =
-            switch folder {
-            case .home(let relative): home.appendingPathComponent(relative, isDirectory: true)
-            case .userPicked: pickedFolder
-            }
+        let watched: URL? = pickedFolder ?? expectedFolder(home: home)
         return GenericTarget(
             displayName: displayName,
             watchedFolder: watched,

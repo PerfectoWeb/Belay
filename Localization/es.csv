@@ -68,6 +68,7 @@ Add a tool…,Settings: Providers,translated,,Add a tool…,Añadir herramienta�
 Add to Claude Code,Settings: Providers,translated,,Add to Claude Code,Añadir a Claude Code
 Add to Cline,Settings: Providers,translated,,Add to Cline,Añadir a Cline
 Add to Codex,Settings: Providers,translated,,Add to Codex,Añadir a Codex
+"Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.",App,translated,,"Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.","Al añadir una herramienta en «Otras herramientas», el selector se abre ahora en la carpeta de esa herramienta, y «Corregir» pide la carpeta correcta. Si añadiste un ajuste predefinido en la versión 2.2.0, pulsa «Corregir» en el panel de Belay."
 Agent,"App, Detection, Settings, Settings: General, Settings: Notifications, Settings: Providers, Statistics, Welcome",translated,,Agent,Agente
 Agent needs you,Settings: Notifications,translated,,Agent needs you,El agente te necesita
 Agent went quiet,Settings: Notifications,translated,,Agent went quiet,Agente en silencio
@@ -184,10 +185,9 @@ Click to see what changed and install it whenever you like.,Settings: Notificati
 Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,Cline aún no ha iniciado ninguna sesión en este Mac. Belay empezará solo cuando ocurra.
 Cline is not installed on this Mac.,Settings: Providers,translated,,Cline is not installed on this Mac.,Cline no está instalado en este Mac.
 Close,"App, Detection, Panel, Settings, Settings: Providers, Welcome",translated,,Close,Cerrar
-Closed-lid hold,"App, Settings",translated,,Closed-lid hold,Trabajo con la tapa cerrada
+Closed-lid hold,Settings,translated,,Closed-lid hold,Trabajo con la tapa cerrada
 Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,Codex aún no ha iniciado ninguna sesión en este Mac. Belay empezará solo cuando ocurra.
 Codex is not installed on this Mac.,Settings: Providers,translated,,Codex is not installed on this Mac.,Codex no está instalado en este Mac.
-Control Belay from your scripts,App,translated,,Control Belay from your scripts,Controla Belay desde tus scripts
 Copied,"Settings, Statistics",translated,,Copied,Copiado
 Copies the card image and the summary text together,Statistics,translated,,Copies the card and summary together,Copia juntos la tarjeta y el resumen
 Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,Copilot aún no ha iniciado ninguna sesión en este Mac. Belay empezará solo cuando ocurra.
@@ -196,7 +196,6 @@ Copy,"App, Detection, Settings, Settings: Providers, Statistics",translated,,Cop
 Copy Install Command,Settings,translated,,Copy Install Command,Copiar comando de instalación
 Copy card and link,Statistics,translated,,Copy card and link,Copiar tarjeta y enlace
 Could not reach the update service.,Settings: General,translated,,Could not reach the update service.,No se pudo contactar con el servicio de actualizaciones.
-Cursor and Ollama,App,translated,,Cursor and Ollama,Cursor y Ollama
 Custom…,Panel,translated,,Custom…,Personalizado…
 Detection health,(unused),translated,,Detection status,Estado de detección
 Diagnostics,"App, Detection, Settings, Settings: Notifications, Settings: Providers",translated,,Diagnostics,Diagnóstico
@@ -261,7 +260,6 @@ Keep crash reports on this Mac,Settings,translated,,Save diagnostic reports on t
 Keep display awake,Settings: Behaviour,translated,,Keep display awake,Mantener la pantalla activa
 Keep tagged or edited screenshots,Settings,translated,,Keep tagged or edited screenshots,Conservar las capturas etiquetadas o editadas
 Keep your Mac awake,Panel,translated,,Keep your Mac awake,Mantener el Mac despierto
-Keep your Mac reachable,App,translated,,Keep your Mac reachable,Mantén tu Mac accesible
 Keeping %@ ready,App,translated,%@,Keeping %@ ready,%@ se mantiene listo
 Keeping the display off saves power and won't interrupt your agent.,Settings: Behaviour,translated,,Keeping the display off saves power and won't interrupt your agent.,Mantener la pantalla apagada ahorra energía y no interrumpe a tu agente.
 Keeping your Mac awake,Panel,translated,,Keeping your Mac awake,Manteniendo el Mac despierto
@@ -303,7 +301,6 @@ Never,"App, Detection, Panel, Settings, Settings: General, Settings: Providers, 
 Never checked.,Settings: General,translated,,Never checked.,Nunca comprobado.
 Never hold sleep.,Panel,translated,,Never keep the Mac awake.,No mantener nunca el Mac despierto.
 New in v%@,App,translated,%@,New in v%@,Novedades en v%@
-New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,App,translated,,New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,Los nuevos ajustes predefinidos en Ajustes mantienen tu Mac despierto mientras Cursor trabaja o un modelo local en Ollama genera una respuesta.
 New version,Settings: Notifications,translated,,New version,Nueva versión
 Nice one,(unused),translated,,Nice one,Muy bien
 Night dimming,"App, Settings",translated,,Night dimming,Atenuación nocturna
@@ -352,7 +349,7 @@ Opens a standard macOS panel so you can approve the folder,Welcome,translated,,O
 Options,"App, Detection, Panel, Settings, Settings: Providers",translated,,Options,Opciones
 Orphan Watch,"App, Detection",translated,,Orphan Watch,Vigilante de procesos
 Other agents,"App, Settings: Providers",translated,,Other agents,Otros agentes
-Other tools,Settings: Providers,translated,,Other tools,Otras herramientas
+Other tools,"App, Settings: Providers",translated,,Other tools,Otras herramientas
 Other tools use folder activity and process checks to detect work.,Settings: Providers,translated,,Other tools use folder activity and process checks to detect work.,Las demás herramientas detectan el trabajo por la actividad de carpetas y comprobaciones de procesos.
 Overview,Statistics,translated,,Overview,Resumen
 Pause on battery power,Settings,translated,,Pause on battery power,Pausar con batería
@@ -366,6 +363,7 @@ Precise,"App, Detection, Settings, Settings: Behaviour, Settings: Notifications,
 Precise Detection,"App, Detection, Settings, Settings: Behaviour, Settings: Notifications, Settings: Providers",translated,,Precise Detection,Detección precisa
 Precise detection rules,Settings: Providers,translated,,Precise detection rules,Reglas de la detección precisa
 Precise · last signal %@ ago,Settings,translated,%@,Precise · last activity %@ ago,Precisa · actividad hace %@
+Presets work in the App Store build,App,translated,,Presets work in the App Store build,Los ajustes predefinidos funcionan en la versión del App Store
 Presses Allow once in Claude and Codex for requests about your local sites.,App,translated,,Presses Allow once in Claude and Codex for requests about your local sites.,Pulsa «Allow once» en Claude y Codex para las peticiones sobre tus sitios locales.
 Processes Belay will ask to quit: %lld. Whatever they have not saved is lost.,App,translated,%lld,Processes Belay will ask to quit: %lld. Whatever they have not saved is lost.,Procesos a los que Belay pedirá cerrarse: %lld. Lo que no hayan guardado se pierde.
 Processes that outlived the session that started them: %lld.,App,translated,%lld,Processes that outlived the session that started them: %lld.,Procesos que sobrevivieron a la sesión que los inició: %lld.
@@ -479,7 +477,6 @@ Update Cline,Settings: Providers,translated,,Update Cline,Actualizar Cline
 Update Codex,Settings: Providers,translated,,Update Codex,Actualizar Codex
 Update Now,"App, Settings, Settings: General",translated,,Update Now,Actualizar ahora
 Update Now (v%@),App,translated,%@,Update Now (v%@),Actualizar ahora (v%@)
-"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.",App,translated,,"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.","Usa Atajos, enlaces belay:// o el comando belay en Terminal para mantener tu Mac despierto durante el tiempo que elijas. Cuando termina el temporizador, Belay vuelve a Auto."
 Version %@ (%@),Settings: About,translated,%@ %@,Version %@ (%@),Versión %@ (%@)
 Version %@ (%@) · %@,Settings: About,translated,%@ %@ %@,Version %@ (%@) · %@,Versión %@ (%@) · %@
 Version %@ is available.,Settings: General,translated,%@,Version %@ is available.,La versión %@ está disponible.
@@ -488,7 +485,7 @@ Waiting for you: %lld,App,translated,%lld,Waiting for you: %lld,Te esperan: %lld
 Warm Microphone,App,translated,,Warm Microphone,Micrófono listo
 Watch,"App, Detection, Panel, Settings, Settings: Notifications, Settings: Providers, Welcome",translated,,Watch,Observar
 Watch Anyway,Settings: Providers,translated,,Watch Anyway,Vigilar de todos modos
-Watch Folder,Settings: Providers,translated,,Watch Folder,Vigilar carpeta
+Watch Folder,"App, Settings: Providers",translated,,Watch Folder,Vigilar carpeta
 Watched Folders,Settings,translated,,Watched Folders,Carpetas vigiladas
 Watches Claude Code's session transcripts to tell when a turn is running.,Settings: Providers,translated,,Watches Claude Code session files to tell when a turn is running.,Observa los archivos de sesión de Claude Code para saber cuándo hay un turno en marcha.
 Watches Cline's session files to tell when a task is running.,Settings: Providers,translated,,Watches Cline session files to tell when a task is running.,Observa los archivos de sesión de Cline para saber cuándo hay una tarea en marcha.
@@ -506,7 +503,6 @@ While holding,"Settings, Settings: Behaviour",translated,,While holding,Mientras
 "While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.",Settings,translated,,"While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.","Con el cargador conectado, el Mac sigue despierto aunque ningún agente trabaje, para que puedas acceder desde otro dispositivo. Si se calienta, entra en reposo igualmente."
 "While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.",Settings,translated,,"While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.","Mientras el micrófono se mantiene abierto, macOS muestra el punto naranja del micrófono. Belay no escucha nada: el sonido se descarta en cuanto llega y nunca se graba, se guarda ni se envía."
 While you were away,Settings: Notifications,translated,,While you were away,Mientras no estabas
-"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.",App,translated,,"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.","Con «Trabajo con la tapa cerrada» activado, tu Mac puede seguir despierto mientras esté enchufado para que accedas a él desde otro dispositivo. Si se calienta demasiado, puede entrar en reposo."
 "With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.",Settings: Providers,translated,%@,"With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.","Con la detección precisa, %@ le dice a Belay el momento exacto en que el trabajo empieza, termina o te espera. La detección se vuelve instantánea y fiable."
 Working,"App, Detection, Panel, Settings: Providers",translated,,Working,Trabajando
 "Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.",Settings,translated,,"Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.","Funciona en las apps de escritorio de Claude y Codex. Los sitios locales son localhost, los nombres que terminan en .local o .test y las direcciones de tu propia red. Todo lo demás te espera."

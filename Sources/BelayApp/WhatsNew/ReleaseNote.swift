@@ -97,32 +97,16 @@ enum ReleaseNotes {
     private static var written: [ReleaseNote] {
         [
             ReleaseNote(
-                version: "2.2.0",
+                version: "2.2.1",
                 items: [
                     .init(
-                        symbol: Mark.code,
-                        title: "Control Belay from your scripts",
+                        symbol: Mark.folder,
+                        title: "Presets work in the App Store build",
                         body: """
-                            Use Shortcuts, belay:// links, or the belay command in Terminal to \
-                            keep your Mac awake for a set time. Belay returns to Auto when the \
-                            timer ends.
-                            """),
-                    .init(
-                        symbol: Mark.trace,
-                        title: "Cursor and Ollama",
-                        body: """
-                            New presets in Settings keep your Mac awake while Cursor works or \
-                            Ollama generates a response with a local model.
-                            """),
-                    .init(
-                        symbol: Mark.laptop,
-                        title: "Keep your Mac reachable",
-                        body: """
-                            With Closed-lid hold enabled, your Mac can stay awake while \
-                            plugged in, so you can access it from another device. It can still \
-                            sleep if it gets too hot.
-                            """,
-                        directOnly: true)
+                            Adding a tool under Other tools now opens the folder picker on that \
+                            tool's folder, and Fix asks for the right one. If you added a preset \
+                            in 2.2.0, press Fix in the Belay panel.
+                            """)
                 ]
             )
         ]

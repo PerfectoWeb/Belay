@@ -25,6 +25,9 @@ enum WatchedFolderAccess {
 
     static var provider: FileAccessProvider { granted }
 
+    /// This build reads a folder only after an open panel handed it over.
+    static let asksFirst = true
+
     /// Records a folder the user just picked in an open panel. Must be called
     /// while the panel's transient scope is still in force, which is why it is
     /// called from the completion handler and not from wherever the target is
@@ -46,6 +49,8 @@ enum WatchedFolderAccess {
     private static let direct = DirectFileAccess()
 
     static var provider: FileAccessProvider { direct }
+
+    static let asksFirst = false
 
     /// Nothing to remember: the direct build reads any folder outright.
     static func remember(_ url: URL) {}

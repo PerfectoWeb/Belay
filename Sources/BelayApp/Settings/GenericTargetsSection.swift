@@ -65,12 +65,26 @@ struct GenericTargetsSection: View {
 
     private func add(_ preset: GenericPreset) {
         guard !isExhausted(preset) else { return }
-        guard let prompt = preset.folderPrompt else {
+        if let prompt = preset.folderPrompt {
+            // The preset cannot know the path — the agent writes wherever you run it.
+            pickFolder(prompt: prompt) { adopt(preset, folder: $0) }
+            return
+        }
+        guard WatchedFolderAccess.asksFirst, let expected = preset.expectedFolder() else {
             withAnimation(TargetTileMetrics.arrival) { targets.append(preset.target()) }
             return
         }
-        // The preset cannot know the path — the agent writes wherever you run it.
-        pickFolder(prompt: prompt) { adopt(preset, folder: $0) }
+        // The preset knows the path and the sandbox still cannot read it: the
+        // panel, opened on that folder, is the grant. Without it the tile was
+        // added and could never see anything.
+        pickFolder(prompt: Self.grantPrompt(for: expected), startingAt: expected) {
+            adopt(preset, folder: $0)
+        }
+    }
+
+    static func grantPrompt(for folder: URL) -> String {
+        let shown = GenericProvider.abbreviated(folder)
+        return String(localized: "Let Belay read \(shown) so it can see that agent work.")
     }
 
     /// Not private: the test for the folder-prompt path calls this instead of
@@ -106,11 +120,18 @@ struct GenericTargetsSection: View {
     /// unresponsive or behind its window, and in the sandboxed build the call is
     /// a synchronous round trip to the open-and-save panel service, which on a
     /// cold launch is a hard freeze rather than a stutter.
-    private func pickFolder(prompt: String, then adopt: @escaping (URL) -> Void) {
+    private func pickFolder(
+        prompt: String, startingAt folder: URL? = nil, then adopt: @escaping (URL) -> Void
+    ) {
         let panel = NSOpenPanel()
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
         panel.allowsMultipleSelection = false
+        if let folder {
+            // These live in dot-folders; unseen, the panel opens on nothing.
+            panel.showsHiddenFiles = true
+            panel.directoryURL = folder
+        }
         panel.message = prompt
         panel.prompt = String(localized: "Watch")
 

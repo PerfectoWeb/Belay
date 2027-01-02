@@ -1,0 +1,47 @@
+App Store "What’s New in This Version" – Belay 2.2.1
+
+Nothing here may mention Precise Detection, hooks, Auto Allow or Lid Hold: the
+App Store build is sandboxed and has none of them. Everything below is true of
+this build on its own.
+
+--- EN ---
+
+Presets under Other tools now work. Adding Cursor, Ollama, OpenCode, Gemini CLI, Cline or Pi opens the folder picker on that tool’s folder. Choose it, and Belay can see when the tool is working.
+
+If you added one of these presets in 2.2.0, press Fix in the Belay panel and choose the folder it opens on. Fix no longer asks for the Claude Code folder when another tool needs access.
+
+--- RU ---
+
+Пресеты в разделе «Другие агенты» теперь работают. При добавлении Cursor, Ollama, OpenCode, Gemini CLI, Cline или Pi окно выбора открывается сразу на папке этого инструмента. Выберите её, и Belay увидит, когда инструмент работает.
+
+Если вы добавили один из этих пресетов в версии 2.2.0, нажмите «Исправить» в панели Belay и выберите папку, на которой откроется окно. «Исправить» больше не запрашивает папку Claude Code, когда доступ нужен другому инструменту.
+
+--- DE ---
+
+Voreinstellungen unter „Weitere Werkzeuge“ funktionieren jetzt. Beim Hinzufügen von Cursor, Ollama, OpenCode, Gemini CLI, Cline oder Pi öffnet sich die Ordnerauswahl direkt im Ordner dieses Werkzeugs. Wähle ihn aus, und Belay erkennt, wann das Werkzeug arbeitet.
+
+Wenn du eine dieser Voreinstellungen in 2.2.0 hinzugefügt hast, klicke im Belay-Panel auf „Beheben“ und wähle den Ordner, der sich öffnet. „Beheben“ fragt nicht mehr nach dem Claude-Code-Ordner, wenn ein anderes Werkzeug Zugriff braucht.
+
+--- ES ---
+
+Los ajustes predefinidos de «Otras herramientas» ya funcionan. Al añadir Cursor, Ollama, OpenCode, Gemini CLI, Cline o Pi, el selector se abre en la carpeta de esa herramienta. Elígela y Belay sabrá cuándo está trabajando.
+
+Si añadiste uno de estos ajustes en la versión 2.2.0, pulsa «Corregir» en el panel de Belay y elige la carpeta en la que se abre. «Corregir» ya no pide la carpeta de Claude Code cuando es otra herramienta la que necesita acceso.
+
+--- FR ---
+
+Les préréglages de « Autres outils » fonctionnent désormais. Lorsque vous ajoutez Cursor, Ollama, OpenCode, Gemini CLI, Cline ou Pi, le sélecteur s’ouvre sur le dossier de cet outil. Choisissez-le, et Belay saura quand l’outil travaille.
+
+Si vous avez ajouté l’un de ces préréglages dans la version 2.2.0, cliquez sur « Corriger » dans le panneau Belay et choisissez le dossier sur lequel il s’ouvre. « Corriger » ne demande plus le dossier de Claude Code lorsqu’un autre outil a besoin d’un accès.
+
+--- IT ---
+
+I preset in «Altri strumenti» ora funzionano. Quando aggiungi Cursor, Ollama, OpenCode, Gemini CLI, Cline o Pi, il selettore si apre sulla cartella di quello strumento. Sceglila, e Belay saprà quando lo strumento sta lavorando.
+
+Se hai aggiunto uno di questi preset nella versione 2.2.0, premi «Risolvi» nel pannello di Belay e scegli la cartella su cui si apre. «Risolvi» non chiede più la cartella di Claude Code quando è un altro strumento ad aver bisogno dell’accesso.
+
+--- ZH ---
+
+“其他工具”中的预设现在可以正常使用了。添加 Cursor、Ollama、OpenCode、Gemini CLI、Cline 或 Pi 时，文件夹选择窗口会直接打开该工具的文件夹。选择它，Belay 就能判断该工具何时在工作。
+
+如果你在 2.2.0 中添加过这些预设，请在 Belay 面板中点按“修复”，并选择窗口打开时所在的文件夹。当其他工具需要访问权限时，“修复”不再要求选择 Claude Code 的文件夹。

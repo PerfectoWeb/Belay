@@ -116,10 +116,15 @@ public actor GenericProvider: ActivityProvider {
 
     /// "~/.codex/sessions" rather than "sessions": the bare last component
     /// told the user nothing about which tool the badge was even about.
-    static func abbreviated(_ url: URL) -> String {
-        let home = FileManager.default.homeDirectoryForCurrentUser.path
+    public static func abbreviated(_ url: URL) -> String {
         let path = url.path
-        return path.hasPrefix(home) ? "~" + path.dropFirst(home.count) : path
+        // Both homes: the sandboxed build has two, and a folder under either
+        // is "~" to the person reading the line.
+        for home in [UserHome.real.path, FileManager.default.homeDirectoryForCurrentUser.path]
+        where path.hasPrefix(home) {
+            return "~" + path.dropFirst(home.count)
+        }
+        return path
     }
 
     /// Never throws on a bad target. One misconfigured folder must not take the

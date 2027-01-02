@@ -36,8 +36,11 @@ struct GenericTargetStore {
             let kept = stored.filter {
                 $0.webhookIdentifier != "codex" && $0.webhookIdentifier != "copilot"
             }
-            if kept.count != stored.count { save(kept) }
-            return kept
+            // And 2.2.1: a preset added in the App Store build pointed into the
+            // sandbox container instead of the home folder.
+            let placed = kept.map { $0.movedOutOfContainer() }
+            if placed != stored { save(placed) }
+            return placed
         } catch {
             // A shape change must not wipe detection silently or crash; fall
             // back to none and say so once.

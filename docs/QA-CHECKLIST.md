@@ -310,6 +310,12 @@ everything except the click. This is the click.
       one is running
 - [x] Quit and reopen. Still ready, with no second panel: this is the bookmark,
       and it is the half that dies silently if only the panel grant was kept
+- [ ] Settings, Other tools, add a preset with a known folder (OpenCode): the
+      folder panel opens on that folder in the real home; choose it and the
+      tile is watching, with nothing to fix in the panel
+- [ ] Cancel that panel instead: no tile is added
+- [ ] A preset left over from 2.2.0: the panel's Fix opens on that tool's
+      folder, not on `~/.claude`, and choosing it clears the notice
 
 Evidence, not just a tick: `BelayClaudeFolderBookmark` (660 bytes) is in
 `~/Library/Containers/com.perfectoweb.belay/Data/Library/Preferences/com.perfectoweb.belay.plist`,

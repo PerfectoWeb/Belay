@@ -68,6 +68,7 @@ Add a tool…,Settings: Providers,translated,,Add a tool…,添加工具…
 Add to Claude Code,Settings: Providers,translated,,Add to Claude Code,添加到 Claude Code
 Add to Cline,Settings: Providers,translated,,Add to Cline,添加到 Cline
 Add to Codex,Settings: Providers,translated,,Add to Codex,添加到 Codex
+"Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.",App,translated,,"Adding a tool under Other tools now opens the folder picker on that tool's folder, and Fix asks for the right one. If you added a preset in 2.2.0, press Fix in the Belay panel.",在“其他工具”中添加工具时，文件夹选择面板现在会直接打开该工具的文件夹，“修复”也会请求正确的文件夹。如果你在 2.2.0 中添加过预设，请在 Belay 面板中点按“修复”。
 Agent,"App, Detection, Settings, Settings: General, Settings: Notifications, Settings: Providers, Statistics, Welcome",translated,,Agent,智能体
 Agent needs you,Settings: Notifications,translated,,Agent needs you,智能体需要你
 Agent went quiet,Settings: Notifications,translated,,Agent went quiet,智能体没有动静
@@ -184,10 +185,9 @@ Click to see what changed and install it whenever you like.,Settings: Notificati
 Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Cline has not started a session on this Mac yet. Belay starts watching by itself when it does.,Cline 尚未在这台 Mac 上启动过会话。一旦启动，Belay 会自动开始监视。
 Cline is not installed on this Mac.,Settings: Providers,translated,,Cline is not installed on this Mac.,此 Mac 上未安装 Cline。
 Close,"App, Detection, Panel, Settings, Settings: Providers, Welcome",translated,,Close,关闭
-Closed-lid hold,"App, Settings",translated,,Closed-lid hold,合盖工作
+Closed-lid hold,Settings,translated,,Closed-lid hold,合盖工作
 Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Codex has not started a session on this Mac yet. Belay starts watching by itself when it does.,Codex 尚未在这台 Mac 上启动过会话。一旦启动，Belay 会自动开始监视。
 Codex is not installed on this Mac.,Settings: Providers,translated,,Codex is not installed on this Mac.,此 Mac 上未安装 Codex。
-Control Belay from your scripts,App,translated,,Control Belay from your scripts,用脚本控制 Belay
 Copied,"Settings, Statistics",translated,,Copied,已复制
 Copies the card image and the summary text together,Statistics,translated,,Copies the card and summary together,同时复制卡片和摘要
 Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,Settings: Providers,translated,,Copilot has not started a session on this Mac yet. Belay starts watching by itself when it does.,Copilot 尚未在这台 Mac 上启动过会话。一旦启动，Belay 会自动开始监视。
@@ -196,7 +196,6 @@ Copy,"App, Detection, Settings, Settings: Providers, Statistics",translated,,Cop
 Copy Install Command,Settings,translated,,Copy Install Command,复制安装命令
 Copy card and link,Statistics,translated,,Copy card and link,复制卡片和链接
 Could not reach the update service.,Settings: General,translated,,Could not reach the update service.,无法连接更新服务。
-Cursor and Ollama,App,translated,,Cursor and Ollama,Cursor 和 Ollama
 Custom…,Panel,translated,,Custom…,自定义…
 Detection health,(unused),translated,,Detection status,检测状态
 Diagnostics,"App, Detection, Settings, Settings: Notifications, Settings: Providers",translated,,Diagnostics,诊断
@@ -261,7 +260,6 @@ Keep crash reports on this Mac,Settings,translated,,Save diagnostic reports on t
 Keep display awake,Settings: Behaviour,translated,,Keep display awake,保持显示器唤醒
 Keep tagged or edited screenshots,Settings,translated,,Keep tagged or edited screenshots,保留已加标签或已编辑的截屏
 Keep your Mac awake,Panel,translated,,Keep your Mac awake,让 Mac 保持唤醒
-Keep your Mac reachable,App,translated,,Keep your Mac reachable,接通电源时保持可访问
 Keeping %@ ready,App,translated,%@,Keeping %@ ready,%@ 保持就绪
 Keeping the display off saves power and won't interrupt your agent.,Settings: Behaviour,translated,,Keeping the display off saves power and won't interrupt your agent.,关闭显示器可以省电，也不会打断智能体。
 Keeping your Mac awake,Panel,translated,,Keeping your Mac awake,正在让 Mac 保持唤醒
@@ -303,7 +301,6 @@ Never,"App, Detection, Panel, Settings, Settings: General, Settings: Providers, 
 Never checked.,Settings: General,translated,,Never checked.,从未检查过。
 Never hold sleep.,Panel,translated,,Never keep the Mac awake.,从不让 Mac 保持唤醒。
 New in v%@,App,translated,%@,New in v%@,v%@ 新增
-New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,App,translated,,New presets in Settings keep your Mac awake while Cursor works or Ollama generates a response with a local model.,设置中新增 Cursor 和 Ollama 预设，让 Mac 在 Cursor 工作或 Ollama 中的本地模型生成回答时保持唤醒。
 New version,Settings: Notifications,translated,,New version,新版本
 Nice one,(unused),translated,,Nice one,不错
 Night dimming,"App, Settings",translated,,Night dimming,夜间调暗
@@ -352,7 +349,7 @@ Opens a standard macOS panel so you can approve the folder,Welcome,translated,,O
 Options,"App, Detection, Panel, Settings, Settings: Providers",translated,,Options,选项
 Orphan Watch,"App, Detection",translated,,Orphan Watch,遗留进程监视
 Other agents,"App, Settings: Providers",translated,,Other agents,其他智能体
-Other tools,Settings: Providers,translated,,Other tools,其他工具
+Other tools,"App, Settings: Providers",translated,,Other tools,其他工具
 Other tools use folder activity and process checks to detect work.,Settings: Providers,translated,,Other tools use folder activity and process checks to detect work.,其他工具通过文件夹活动和进程检查来检测工作。
 Overview,Statistics,translated,,Overview,概览
 Pause on battery power,Settings,translated,,Pause on battery power,使用电池时暂停
@@ -366,6 +363,7 @@ Precise,"App, Detection, Settings, Settings: Behaviour, Settings: Notifications,
 Precise Detection,"App, Detection, Settings, Settings: Behaviour, Settings: Notifications, Settings: Providers",translated,,Precise Detection,精确检测
 Precise detection rules,Settings: Providers,translated,,Precise detection rules,精确检测规则
 Precise · last signal %@ ago,Settings,translated,%@,Precise · last activity %@ ago,精确 · 最近活动于 %@ 前
+Presets work in the App Store build,App,translated,,Presets work in the App Store build,预设现在可在 App Store 版本中使用
 Presses Allow once in Claude and Codex for requests about your local sites.,App,translated,,Presses Allow once in Claude and Codex for requests about your local sites.,在 Claude 和 Codex 中替你为本地网站的请求点按“Allow once”。
 Processes Belay will ask to quit: %lld. Whatever they have not saved is lost.,App,translated,%lld,Processes Belay will ask to quit: %lld. Whatever they have not saved is lost.,Belay 将请求退出的进程数：%lld。尚未保存的内容将丢失。
 Processes that outlived the session that started them: %lld.,App,translated,%lld,Processes that outlived the session that started them: %lld.,比启动它们的会话存活更久的进程：%lld。
@@ -479,7 +477,6 @@ Update Cline,Settings: Providers,translated,,Update Cline,更新 Cline
 Update Codex,Settings: Providers,translated,,Update Codex,更新 Codex
 Update Now,"App, Settings, Settings: General",translated,,Update Now,立即更新
 Update Now (v%@),App,translated,%@,Update Now (v%@),立即更新到 v%@
-"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.",App,translated,,"Use Shortcuts, belay:// links, or the belay command in Terminal to keep your Mac awake for a set time. Belay returns to Auto when the timer ends.",通过快捷指令、belay:// 链接或终端中的 belay 命令，让 Mac 在指定时间内保持唤醒。计时结束后，Belay 会恢复为“自动”模式。
 Version %@ (%@),Settings: About,translated,%@ %@,Version %@ (%@),版本 %@ (%@)
 Version %@ (%@) · %@,Settings: About,translated,%@ %@ %@,Version %@ (%@) · %@,版本 %@ (%@) · %@
 Version %@ is available.,Settings: General,translated,%@,Version %@ is available.,版本 %@ 已可用。
@@ -488,7 +485,7 @@ Waiting for you: %lld,App,translated,%lld,Waiting for you: %lld,等待回应：%
 Warm Microphone,App,translated,,Warm Microphone,麦克风预热
 Watch,"App, Detection, Panel, Settings, Settings: Notifications, Settings: Providers, Welcome",translated,,Watch,监视
 Watch Anyway,Settings: Providers,translated,,Watch Anyway,仍要监视
-Watch Folder,Settings: Providers,translated,,Watch Folder,监视文件夹
+Watch Folder,"App, Settings: Providers",translated,,Watch Folder,监视文件夹
 Watched Folders,Settings,translated,,Watched Folders,监视的文件夹
 Watches Claude Code's session transcripts to tell when a turn is running.,Settings: Providers,translated,,Watches Claude Code session files to tell when a turn is running.,监视 Claude Code 的会话文件，以判断轮次何时在运行。
 Watches Cline's session files to tell when a task is running.,Settings: Providers,translated,,Watches Cline session files to tell when a task is running.,监视 Cline 的会话文件，以判断任务何时在运行。
@@ -506,7 +503,6 @@ While holding,"Settings, Settings: Behaviour",translated,,While holding,保持�
 "While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.",Settings,translated,,"While plugged in, your Mac stays awake even with no agent working, so you can reach it from another device. It can still sleep if it gets too hot.",接通电源时，即使没有智能体在工作，Mac 也保持唤醒，方便从其他设备访问。过热时仍会进入睡眠。
 "While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.",Settings,translated,,"While the microphone is held, macOS shows the orange microphone dot. Belay listens to nothing: the sound is thrown away as it arrives, never recorded, stored or sent.",保持麦克风开启期间，macOS 会显示橙色麦克风指示点。Belay 什么都不听：声音一到即被丢弃，从不录制、存储或发送。
 While you were away,Settings: Notifications,translated,,While you were away,在您离开期间
-"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.",App,translated,,"With Closed-lid hold enabled, your Mac can stay awake while plugged in, so you can access it from another device. It can still sleep if it gets too hot.",开启合盖工作后，Mac 可在接通电源时保持唤醒，方便你从其他设备访问。温度过高时，仍可进入睡眠。
 "With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.",Settings: Providers,translated,%@,"With precise detection, %@ tells Belay the exact moment work starts, stops, or waits for you. Detection becomes instant and reliable.",启用精确检测后，%@ 会在工作开始、结束或等待你的那一刻直接告诉 Belay。检测变得即时而可靠。
 Working,"App, Detection, Panel, Settings: Providers",translated,,Working,工作中
 "Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.",Settings,translated,,"Works in the Claude and Codex desktop apps. Local sites are localhost, names ending in .local or .test, and addresses on your own network. Everything else waits for you.",适用于 Claude 和 Codex 桌面 App。本地网站指 localhost、以 .local 或 .test 结尾的名称，以及你自己网络中的地址。其余请求都会等你处理。

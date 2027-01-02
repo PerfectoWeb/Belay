@@ -289,6 +289,11 @@ including DeepSeek-backed tools:
   the one place a live process is a signal and not just context. It uses
   `PROC_PIDTASKINFO`, which the App Sandbox answers for the user's other
   processes, so it works in both builds
+- a preset that knows its folder resolves it against the account's home, never
+  Foundation's, which inside the sandbox is the container. The App Store build
+  still cannot read that folder until an open panel hands it over, so adding
+  such a preset there opens the panel on the folder, and the panel's "Fix"
+  for a tool that lost its grant opens it again on the same folder
 
 Ship the generic provider with 2–3 preset templates (Aider, Gemini CLI, Cline)
 that are just pre-filled configurations, not code.

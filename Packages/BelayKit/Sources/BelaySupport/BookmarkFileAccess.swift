@@ -205,7 +205,7 @@ public final class BookmarkFileAccess: FileAccessProvider, @unchecked Sendable {
     /// somebody else's path.
     private func isOurs(_ url: URL) -> Bool { Self.covers(root, url) }
 
-    static func covers(_ directory: URL, _ url: URL) -> Bool {
+    public static func covers(_ directory: URL, _ url: URL) -> Bool {
         let parent = directory.standardizedFileURL.path
         let child = url.standardizedFileURL.path
         return child == parent || child.hasPrefix(parent.hasSuffix("/") ? parent : parent + "/")
